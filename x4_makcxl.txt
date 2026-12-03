@@ -66187,6 +66187,7 @@
  30100.005   3202  n      K39    2n     K38g    sig     mon excfun    1.36E+07  1.50E+07     4         -         - -   - -         - 1968 Peto
  30100.006   3126  n      Pr141  2n     Pr140   sig     mon excfun    1.50E+07  1.50E+07     1         -         - -   - -         - 1968 Peto
  30101.018   3126  n      Zn70   2n     Zn69m   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1968 Karolyi
+ 30101.018   3225  n      Zn70   2n     Zn69m   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1968 Karolyi
  30102.002   3126  n      Li7    d      He6     adxl    mon angdisc     0.0000    0.0000     1 1.440E+07 0.000E+00 -   - -         - 1970 Miljanic
  30102.003   3126  n      Li7    t      He5     adxl    mon angdisc     0.0000    0.0000     1 1.440E+07 0.000E+00 -   - -         - 1970 Miljanic
  30103.002   3126  n      B10    t      Be8     ddxl    mon enedisl   3.27E+06  1.53E+07    72 1.440E+07         - L   4 -         - 1967 Valkovic
@@ -66194,13 +66195,41 @@
  30103.004   3126  n      B10    t      Be8     adxc    mon angdisc     0.0000  116.9900     8 1.440E+07 2.900E+06 -   - -         - 1967 Valkovic
  30104.003   3126  n      In113  2n     In112   sig     mon excfun    1.30E+07  1.78E+07    11         -         - -   - -         - 1973 Decowski
  30105.002   3126  n      Sn118  p      In118g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.002   3225  n      Sn118  p      In118g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.003   3202  n      Sn118  p      In118r  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.003   3225  n      Sn118  p      In118r  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.004   3225  n      Sn118  p      In118   sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.005   3126  n      Sn119  p      In119g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.005   3225  n      Sn119  p      In119g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.006   3173  n      Sn119  p      In119m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.006   3225  n      Sn119  p      In119m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.008   3225  n      Sn119  p      In119   sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.009   3202  n      Sn118  x      In117g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.009   3225  n      Sn118  x      In117g  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.010   3202  n      Sn118  x      In117m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.010   3225  n      Sn118  x      In117m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.011   3202  n      Sn118  x      In117   sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.011   3225  n      Sn118  x      In117   sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
  30105.012   3126  n      Sn118  2n     Sn117m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.012   3225  n      Sn118  2n     Sn117m  sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.013   3225  n      Sn116  p      In116g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.014   3225  n      Sn116  p      In116r  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.016   3225  n      Sn116  p      In116   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.017   3225  n      Sn117  p      In117g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.018   3225  n      Sn117  p      In117m  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.020   3225  n      Sn117  p      In117   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.021   3225  n      Te124  p      Sb124g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.022   3225  n      Te124  p      Sb124m  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.025   3225  n      Te124  p      Sb124   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.026   3225  n      Te128  p      Sb128g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.027   3225  n      Te128  p      Sb128m  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.028   3225  n      Te128  p      Sb128   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.029   3225  n      Te130  p      Sb130m  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.030   3225  n      Te130  p      Sb130g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.031   3225  n      Te130  p      Sb130   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.032   3225  n      Te130  2n     Te129g  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.033   3225  n      Te130  2n     Te129m  sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
+ 30105.035   3225  n      Te130  2n     Te129   sig     mon excfun    1.42E+07  1.42E+07     1         -         - -   - -         - 1965 Brzosko
  30106.006   3126  n      Sc45   2p     K44     sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1970 Lulic
  30106.007   3126  n      V51    2p     Sc50    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1970 Lulic
  30106.008   3126  n      As75   2p     Ga74    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1970 Lulic
@@ -66561,6 +66590,7 @@
  30203.008   3132  n      Te128  a      Sn125   ddxl    mon enedisl   1.26E+07  1.72E+07    24 1.440E+07         - L   0 -         - 1970 Jurcevic
  30203.009   3132  n      Te128  a      Sn125   adxl    mon angdisl     0.0000    0.0000     1 1.440E+07         - -   - -         - 1970 Jurcevic
  30204.002   3132  n      As75   tot    -       sig     mon excfun    1.00E-02  1.07E-01    70         -         - -   - -         - 1960 Dragomirescu
+ 30204.002   3225  n      As75   tot    -       sig     mon excfun    1.00E-02  1.07E-01    70         -         - -   - -         - 1960 Dragomirescu
  30205.002   3132  n      As75   tot    -       sig     mon excfun    2.72E-03  8.01E-03    20         -         - -   - -         - 1962 Bally
  30205.003   3132  n      Sb     tot    -       sig     mon excfun    2.72E-03  9.47E-03    23         -         - -   - -         - 1962 Bally
  30205.004   3132  n      Se     tot    -       sig     mon excfun    2.72E-03  9.47E-03    21         -         - -   - -         - 1962 Bally
@@ -66816,17 +66846,29 @@
  30289.002   3132  n      Cu     g      -       sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1971 Markovic
  30289.004   3132  n      Ta181  g      Ta182   sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1971 Markovic
  30290.002   3132  n      Os192  g      Os193   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.002   3225  n      Os192  g      Os193   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.003   3132  n      Os184  2n     Os183g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.003   3225  n      Os184  2n     Os183g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.004   3132  n      Os184  2n     Os183m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.004   3225  n      Os184  2n     Os183m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.005   3132  n      Os186  2n     Os185   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.005   3225  n      Os186  2n     Os185   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.006   3132  n      Os192  2n     Os191g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.006   3225  n      Os192  2n     Os191g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.007   3132  n      Os192  2n     Os191m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.007   3225  n      Os192  2n     Os191m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.008   3132  n      Os192  a      W189    sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.008   3225  n      Os192  x      W189    sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.009   3132  n      Os184  p      Re184g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.009   3225  n      Os184  p      Re184g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.010   3132  n      Os188  p      Re188   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.010   3225  n      Os188  p      Re188   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.011   3132  n      Os189  p      Re189   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.011   3225  n      Os189  p      Re189   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.012   3132  n      Os190  p      Re190g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.012   3225  n      Os190  p      Re190g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30290.013   3132  n      Os190  p      Re190m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
+ 30290.013   3225  n      Os190  p      Re190m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1976 Kovacs
  30292.002   3132  n      Rh103  el     Rh103   adxl    mon excfun    2.00E+05  1.30E+06     8         -         - L  75 -         - 1978 Barnard
  30292.002   3132  n      Rh103  el     Rh103   adxl    mon excfun    2.00E+05  1.30E+06     9         -         - L  30 -         - 1978 Barnard
  30292.002   3132  n      Rh103  el     Rh103   adxl    mon excfun    2.00E+05  1.30E+06     9         -         - L  45 -         - 1978 Barnard
@@ -66951,25 +66993,46 @@
  30316.005   3223  n      Ag109  2n     Ag108g  sig     mon excfun    1.31E+07  1.79E+07    10         -         - -   - -         - 1975 Augustyniak
  30316.006   3223  n      Ag109  p      Pd109m  sig     mon excfun    1.30E+07  1.66E+07     8         -         - -   - -         - 1975 Augustyniak
  30322.002   3134  n      Na23   a      F20     sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.002   3134  n      Na23   a      F20     sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.003   3134  n      Mg26   p      Na26    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.003   3134  n      Mg26   p      Na26    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.004   3134  n      Al27   2n     Al26m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.004   3225  n      Al27   2n     Al26m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.005   3134  n      Cl35   2n     Cl34g   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.005   3134  n      Cl35   2n     Cl34g   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.006   3134  n      K39    2n     K38m    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.006   3225  n      K39    2n     K38m    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.007   3134  n      K41    a      Cl38m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.007   3225  n      K41    a      Cl38m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.008   3222  n      Ti46   p      Sc46m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.008   3222  n      Ti46   p      Sc46m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.009   3222  n      Ti50   p      Sc50m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.009   3222  n      Ti50   p      Sc50m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.010   3222  n      Br79   inl    Br79m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.010   3222  n      Br79   inl    Br79m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.011   3222  n      Zr     x      Zr90m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.011   3222  n      Zr     x      Zr90m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.012.1 3145  n      In115  2n     In114l  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.012.1 3145  n      In115  2n     In114l  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.012.2 3145  n      In115  2n     In114m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.012.2 3145  n      In115  2n     In114m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.013   3222  n      Ba     x      Ba136m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.013   3222  n      Ba     x      Ba136m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.014   3222  n      Ce140  2n     Ce139m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.014   3222  n      Ce140  2n     Ce139m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.015   3222  n      Er     x      Er167m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.015   3222  n      Er     x      Er167m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.016   3134  n      Yb176  2n     Yb175l  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.016   3134  n      Yb176  2n     Yb175l  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.017   3222  n      W      x      W183m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.017   3222  n      W      x      W183m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.018   3134  n      Os192  p      Re192   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.018   3134  n      Os192  p      Re192   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.019   3134  n      Au197  inl    Au197m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.019   3225  n      Au197  inl    Au197m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.020   3134  n      Pb204  x      Pb203m  sigc    mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.020   3134  n      Pb204  x      Pb203m  sigc    mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
+ 30322.021   3134  n      Pb     x      Pb207m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30322.021   3134  n      Pb     x      Pb207m  sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Janczyszyn
  30324.002   3173  n      Zn70   x      Cu70g   sigc    mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1973 Szalay
  30328.013   3191  n      Ba134  g      Ba135   sig     mon excfun    3.50E+03  1.75E+05    15         -         - -   - -         - 1976 Musgrove
@@ -67049,9 +67112,14 @@
  30338.006   3208  n      Ba137  inl    Ba137m  sig     mon excfun    2.80E+06  2.80E+06     1         -         - -   - -         - 1968 Bornemisza-Pauspertl
  30338.007   3208  n      In115  inl    In115m  sig     mon excfun    2.80E+06  2.80E+06     1         -         - -   - -         - 1968 Bornemisza-Pauspertl
  30339.002   3134  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
+ 30339.002   3225  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     2         -         - -   - -         - 1976 Gil Gerbino
  30339.003   3134  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
+ 30339.003   3225  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     2         -         - -   - -         - 1976 Gil Gerbino
  30339.004   3134  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
+ 30339.004   3225  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
  30339.005   3134  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
+ 30339.005   3225  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
+ 30339.006   3225  n      Tl203  2n     Tl202   sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Gil Gerbino
  30341.003   3134  n      Sr86   g      Sr87m   sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1964 Gulyas
  30343.002   3134  n      B      tot    -       sig     mon excfun    2.50E+04  2.50E+04     1         -         - -   - -         - 1973 Kondaiah
  30343.003   3134  n      Al27   tot    -       sig     mon excfun    2.50E+04  2.50E+04     1         -         - -   - -         - 1973 Kondaiah
@@ -67132,6 +67200,7 @@
  30367.003   3134  0      Pu240  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1973 Boldeman
  30367.004   3134  0      Pu242  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1973 Boldeman
  30368.031   3166  n      Cl35   a      P32     sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1969 Vichai Hayodom
+ 30368.031   3225  n      Cl35   a      P32     sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1969 Hayodom
  30369.005   3191  n      Sr88   g      Sr89    sig     mon excfun    1.25E+04  2.50E+05    11         -         - -   - -         - 1976 Boldeman
  30370.002   3148  n      Th230  f      -       nup     mon excfun    7.15E+05  1.90E+06     5         -         - -   - -         - 1976 Boldeman
  30374.003   3134  n      Ca40   a      Ar37    sig     mon excfun    2.40E+06  2.86E+06     6         - 0.000E+00 -   - -         - 1974 Bartle
@@ -67188,56 +67257,114 @@
  30398.002   3134  n      K41    a      Cl38    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1977 Pfrepper
  30399.002   3134  n      U235   f      -       sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1978 Berceanu
  30400.003   3135  n      Al27   a      Na24    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.003   3225  n      Al27   a      Na24    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.004   3135  n      Al27   p      Mg27    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.004   3225  n      Al27   p      Mg27    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.005   3135  n      Mn55   2n     Mn54    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.005   3225  n      Mn55   2n     Mn54    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.006   3135  n      Co59   2n     Co58    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.006   3225  n      Co59   2n     Co58    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.007   3135  n      Ni58   p      Co58    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.007   3225  n      Ni58   p      Co58    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.008   3135  n      Cu63   2n     Cu62    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.008   3225  n      Cu63   2n     Cu62    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.009   3135  n      Zn64   p      Cu64    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.009   3225  n      Zn64   p      Cu64    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.010   3135  n      In115  inl    In115m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.010   3225  n      In115  inl    In115m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.011   3135  n      Au197  2n     Au196   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.011   3225  n      Au197  2n     Au196   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.012   3135  n      Au197  g      Au198   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.012   3225  n      Au197  g      Au198   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.013   3135  n      N14    2n     N13     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.013   3225  n      N14    2n     N13     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.014   3135  n      F19    2n     F18     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.014   3225  n      F19    2n     F18     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.015   3135  n      F19    p      O19     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.015   3225  n      F19    p      O19     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.016   3135  n      Na23   g      Na24    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.016   3225  n      Na23   g      Na24    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.017   3135  n      Ti46   2n     Ti45    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.017   3225  n      Ti46   2n     Ti45    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.018   3135  n      Ti46   p      Sc46    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.018   3225  n      Ti46   p      Sc46    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.019   3135  n      Ti47   p      Sc47    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.019   3225  n      Ti47   p      Sc47    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.020   3135  n      Ti48   p      Sc48    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.020   3225  n      Ti48   p      Sc48    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.021   3135  n      V51    p      Ti51    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.021   3225  n      V51    p      Ti51    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.022   3135  n      V51    g      V52     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.022   3225  n      V51    g      V52     sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.023   3135  n      V51    a      Sc48    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.023   3225  n      V51    a      Sc48    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.024   3135  n      Mn55   g      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.024   3225  n      Mn55   g      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.025   3135  n      Co59   p      Fe59    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.025   3225  n      Co59   p      Fe59    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.026   3135  n      Co59   g      Co60    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.026   3225  n      Co59   g      Co60    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.027   3135  n      Co59   a      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.027   3225  n      Co59   a      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.028   3135  n      Cu65   g      Cu66    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.028   3225  n      Cu65   g      Cu66    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.029   3135  n      Zr90   2n     Zr89    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.029   3225  n      Zr90   2n     Zr89    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.030   3135  n      Zr90   p      Y90m    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.030   3225  n      Zr90   p      Y90m    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.031   3135  n      Zr94   g      Zr95    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.031   3225  n      Zr94   g      Zr95    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.032   3135  n      Zr96   g      Zr97    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.032   3225  n      Zr96   g      Zr97    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.033   3135  n      Nb93   2n     Nb92m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.033   3225  n      Nb93   2n     Nb92m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.034   3135  n      Nb93   a      Y90m    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.034   3225  n      Nb93   a      Y90m    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.035   3135  n      Mo92   p      Nb92m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.035   3225  n      Mo92   p      Nb92m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.036   3135  n      Mo92   a      Zr89    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.036   3225  n      Mo92   a      Zr89    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.037.1 3135  n      Mo95   p      Nb95m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.037.1 3225  n      Mo95   p      Nb95m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.037.2 3135  n      Mo95   p      Nb95g   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.037.2 3225  n      Mo95   p      Nb95g   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.038   3225  n      Mo     x      Mo99    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.039   3135  n      Mo100  g      Mo101   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.039   3225  n      Mo100  g      Mo101   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.040.1 3135  n      In113  2n     In112m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.040.1 3225  n      In113  2n     In112m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.040.2 3135  n      In113  2n     In112   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.040.2 3225  n      In113  2n     In112g  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.041   3135  n      In113  inl    In113m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.041   3225  n      In113  inl    In113m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.042   3135  n      In115  g      In116m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.042   3225  n      In115  g      In116m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.043   3135  n      Ta181  g      Ta182   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.043   3225  n      Ta181  g      Ta182   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
  30400.044   3135  n      Cd116  g      Cd117   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.044   3225  n      Cd116  g      Cd117   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.045   3225  n      Cd     x      Cd111m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.046   3225  n      Cu     x      Cu64    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
  30400.047   3135  n      Sr84   g      Sr85m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.047   3225  n      Sr84   g      Sr85m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.048   3225  n      Sr     x      Sr87m   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
  30400.049   3135  n      Ba138  g      Ba139   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.049   3225  n      Ba138  g      Ba139   sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.050   3225  n      Ba     x      Ba135m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.051   3225  n      Ba     x      Ba137m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
+ 30400.052   3225  n      Hg     x      Hg199m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
  30400.053   3135  n      Pb204  inl    Pb204m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.053   3225  n      Pb204  inl    Pb204m  sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1975 Dezso
  30400.054   3135  n      Si28   p      Al28    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.054   3225  n      Si28   p      Al28    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1978 Dezso
  30400.055   3135  n      Si29   p      Al29    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.055   3225  n      Si29   p      Al29    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1978 Dezso
  30400.056   3135  n      Fe54   p      Mn54    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.056   3225  n      Fe54   p      Mn54    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1978 Dezso
  30400.057   3135  n      Fe56   p      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.057   3225  n      Fe56   p      Mn56    sig     fis excfun    1.41E+06  1.41E+06     1         -         - -   - -         - 1978 Dezso
  30400.058   3162  n      As75   g      As76    sig     fis excfun    1.42E+06  1.42E+06     1         -         - -   - -         - 1977 Dezso
+ 30400.058   3225  n      As75   g      As76    sig     fis excfun    1.42E+06  1.42E+06     1         -         - -   - -         - 1975 Dezso
  30402.002   3162  n      Sm149  a      Nd146   sig     mxw excfun    1.42E+06  1.42E+06     1 2.530E-02         - -   - -         - 1967 Dakowski
  30403.002   3135  n      Al27   a      Na24    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1959 Khurana
  30403.003   3135  n      Al27   p      Mg27    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 1959 Khurana
@@ -67346,11 +67473,17 @@
  30449.002   3207  n      Bi209  a      Tl206m  sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1978 Bornemisza-Pauspertl
  30449.003   3207  n      Bi209  3n     Bi207   sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1978 Bornemisza-Pauspertl
  30451.002   3135  n      In115  inl    In115m  sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.002   3225  n      In115  inl    In115m  sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30451.003   3135  n      Zn64   p      Cu64    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.003   3225  n      Zn64   p      Cu64    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30451.004   3135  n      Al27   p      Mg27    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.004   3225  n      Al27   p      Mg27    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30451.005   3135  n      Fe56   p      Mn56    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.005   3225  n      Fe56   p      Mn56    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30451.006   3135  n      Mg24   p      Na24    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.006   3225  n      Mg24   p      Na24    sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30451.007   3135  n      F19    2n     F18     sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
+ 30451.007   3225  n      F19    2n     F18     sig     fis excfun    1.00E+06  1.00E+06     1         -         - -   - -         - 1978 Najzer
  30452.002   3201  n      Au197  g      Au198   sig     spa excfun    7.60E+05  7.60E+05     1         -         - -   - -         - 1978 Garlea
  30452.003   3201  n      In115  g      In116m  sig     spa excfun    7.60E+05  7.60E+05     1         -         - -   - -         - 1978 Garlea
  30452.004   3201  n      In115  inl    In115m  sig     spa excfun    7.60E+05  7.60E+05     1         -         - -   - -         - 1978 Garlea
@@ -67375,9 +67508,14 @@
  30457.002   3135  n      Al27   p      Mg27    sig     mon excfun    2.78E+06  4.59E+06    16         -         - -   - -         - 1977 Chi-Fong Ai
  30457.003   3135  n      Fe54   p      Mn54    sig     mon excfun    2.78E+06  4.59E+06    10         -         - -   - -         - 1977 Chi-Fong Ai
  30458.002   3135  n      Si28   p      Al28    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
+ 30458.002   3225  n      Si28   p      Al28    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
  30458.003   3135  n      P31    a      Al28    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
+ 30458.003   3225  n      P31    a      Al28    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
  30458.004   3135  n      Si30   a      Mg27    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
+ 30458.004   3225  n      Si30   a      Mg27    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
  30458.005   3135  n      Zn66   p      Cu66    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
+ 30458.005   3225  n      Zn66   p      Cu66    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
+ 30458.006   3225  n      Zn64   p      Cu64    sig     fis excfun    2.00E+06  2.00E+06     2         -         - -   - -         - 1976 Pfrepper
  30458.006.1 3135  n      Zn64   p      Cu64    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
  30458.006.2 3135  n      Zn64   p      Cu64    sig     fis excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 1976 Pfrepper
  30460.002   3135  n      U238   g      U239    sig     mon excfun    2.40E+04  3.00E+04     2         -         - -   - -         - 1977 Dietze
@@ -67504,6 +67642,10 @@
  30483.002   3187  n      Fe56   p      Mn56    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1978 Li Chi-Chou
  30483.003   3187  n      Fe56   p      Mn56    sig     mon excfun    1.28E+07  1.83E+07    24         -         - -   - -         - 1978 Li Chi-Chou
  30484.002   3135  n      In115  inl    In115m  sig     mon excfun    5.30E+05  1.31E+06     4         -         - -   - -         - 1980 Adamski
+ 30484.002   3225  n      In115  inl    In115m  sig     mon excfun    5.30E+05  1.31E+06     4         -         - -   - -         - 1980 Adamski
+ 30484.003   3225  n      Na23   2n     Na22    sig     mon excfun    1.55E+07  1.79E+07     6         -         - -   - -         - 1980 Adamski
+ 30484.004.1 3225  n      Ni58   2n     Ni57    sig     mon excfun    1.40E+07  1.79E+07     4         -         - -   - -         - 1980 Adamski
+ 30484.004.2 3225  n      Ni58   2n     Ni57    sig     mon excfun    1.74E+07  1.79E+07     2         -         - -   - -         - 1980 Adamski
  30486.004   3191  n      Fe58   g      Fe59    sig     mon excfun    4.50E+03  1.75E+05    12         -         - -   - -         - 1980 Allen
  30487.002   3135  n      Sr86   g      Sr87    sig     mon excfun    3.50E+03  1.75E+05    15         -         - -   - -         - 1982 Hicks
  30487.003   3135  n      Sr86   g      Sr87    sig     mxw excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 1982 Hicks
@@ -67536,11 +67678,17 @@
  30493.008   3135  n      La139  g      La140   sig     mon excfun    2.40E+04  2.40E+04     1         -         - -   - -         - 1970 Chaturvedi
  30493.009   3135  n      Pr141  g      Pr142   sig     mon excfun    2.40E+04  2.40E+04     1         -         - -   - -         - 1970 Chaturvedi
  30495.002   3202  n      U235   f      -       fyc     mxw nucdis     38091.9   60147.9    12 2.530E-02         - -   - -         - 1979 Ramaswami
+ 30495.002   3225  n      U235   f      -       fyc     mxw nucdis     38091.9   60147.9    13 2.530E-02         - -   - -         - 1979 Ramaswami
  30495.003   3202  n      Pu239  f      -       fyc     mxw nucdis     38091.9   60147.9    12 2.530E-02         - -   - -         - 1979 Ramaswami
+ 30495.003   3225  n      Pu239  f      -       fyc     mxw nucdis     38091.9   60147.9    13 2.530E-02         - -   - -         - 1979 Ramaswami
  30496.002   3117  n      U235   f      -       fyc     spa nucdis     30072.9   65161.9     2 2.530E-02         - -   - -         - 1974 Rao
+ 30496.002   3225  n      U235   f      -       fyc     spa nucdis     30072.9   65161.9     2 2.530E-02         - -   - -         - 1974 Rao
  30496.003   3131  n      U235   f      -       fyc     spa nucdis     38089.9   56140.9     3 2.530E-02         - -   - -         - 1974 Rao
+ 30496.003   3225  n      U235   f      -       fyc     spa nucdis     38089.9   56140.9     3 2.530E-02         - -   - -         - 1974 Rao
  30496.004   3117  n      U      f      -       fyc     spa nucdis     28066.9   71177.9     5 2.530E-02         - -   - -         - 1974 Rao
+ 30496.004   3225  n      U      f      -       fyc     spa nucdis     28066.9   71177.9     5 2.530E-02         - -   - -         - 1974 Rao
  30496.005   3117  n      U      f      -       fyc     spa nucdis     38089.9   56140.9     3 2.530E-02         - -   - -         - 1974 Rao
+ 30496.005   3225  n      U      f      -       fyc     spa nucdis     38089.9   56140.9     3 2.530E-02         - -   - -         - 1974 Rao
  30496.006   3117  n      U      f      -       fyc     spa nucdis     29067.9   71177.9     2 1.000E+06         - -   - -         - 1974 Rao
  30496.007   3117  n      U      f      -       fyc     spa nucdis     38089.9   47111.9     2 1.000E+06         - -   - -         - 1974 Rao
  30496.008   3117  n      U238   f      -       fyc     spa nucdis     28066.9   71177.9    12 1.000E+06         - -   - -         - 1974 Rao
@@ -67626,61 +67774,117 @@
  30531.003   3137  n      Be9    a      He6     sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30531.004   3137  n      Be9    p      Li9     sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30532.002   3137  n      Mg     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.002   3225  n      Mg     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.003   3137  n      Mg     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.003   3225  n      Mg     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.004   3137  n      Al27   g      Al28    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.004   3225  n      Al27   g      Al28    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.005   3137  n      Al27   g      Al28    edxl    mon enedisl   1.32E+07  2.38E+07    22 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.005   3225  n      Al27   g      Al28    edxl    mon enedisl   1.32E+07  2.38E+07    22 1.410E+07         - -   - -         - 1979 Budnar
  30532.006   3137  n      Si     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.006   3225  n      Si     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.007   3137  n      Si     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.007   3225  n      Si     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.008   3137  n      P31    g      P32     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.008   3225  n      P31    g      P32     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.009   3137  n      P31    g      P32     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.009   3225  n      P31    g      P32     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.010   3137  n      S      g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.010   3225  n      S      g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.011   3137  n      S      g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.011   3225  n      S      g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.012   3137  n      Ca     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.012   3225  n      Ca     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.013   3137  n      Ca     g      -       edxl    mon enedisl   1.22E+07  2.38E+07    24 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.013   3225  n      Ca     g      -       edxl    mon enedisl   1.22E+07  2.38E+07    24 1.410E+07         - -   - -         - 1979 Budnar
  30532.014   3137  n      Sc45   g      Sc46    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.014   3225  n      Sc45   g      Sc46    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.015   3137  n      Sc45   g      Sc46    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.015   3225  n      Sc45   g      Sc46    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.016   3137  n      V51    g      V52     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.016   3225  n      V51    g      V52     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.017   3137  n      V51    g      V52     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.017   3225  n      V51    g      V52     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.018   3137  n      Cr     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.018   3225  n      Cr     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.019   3137  n      Cr     g      -       edxl    mon enedisl   1.28E+07  2.38E+07    23 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.019   3225  n      Cr     g      -       edxl    mon enedisl   1.28E+07  2.38E+07    23 1.410E+07         - -   - -         - 1979 Budnar
  30532.020   3137  n      Mn55   g      Mn56    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.020   3225  n      Mn55   g      Mn56    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.021   3137  n      Mn55   g      Mn56    edxl    mon enedisl   1.32E+07  2.38E+07    22 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.021   3225  n      Mn55   g      Mn56    edxl    mon enedisl   1.32E+07  2.38E+07    22 1.410E+07         - -   - -         - 1979 Budnar
  30532.022   3137  n      Fe     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.022   3225  n      Fe     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.023   3137  n      Fe     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.023   3225  n      Fe     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.024   3137  n      Co59   g      Co60    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.024   3225  n      Co59   g      Co60    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.025   3137  n      Co59   g      Co60    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.025   3225  n      Co59   g      Co60    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.026   3137  n      Cu     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.026   3225  n      Cu     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.027   3137  n      Cu     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.027   3225  n      Cu     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.028   3137  n      Se     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.028   3225  n      Se     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.029   3137  n      Se     g      -       edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.029   3225  n      Se     g      -       edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
  30532.030   3137  n      Br     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.030   3225  n      Br     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.031   3137  n      Br     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.031   3225  n      Br     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.032   3137  n      Sr     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.032   3225  n      Sr     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.033   3137  n      Sr     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.033   3225  n      Sr     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.034   3137  n      Y89    g      Y90     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.034   3225  n      Y89    g      Y90     sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.035   3137  n      Y89    g      Y90     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.035   3225  n      Y89    g      Y90     edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.036   3137  n      In     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.036   3225  n      In     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.037   3137  n      In     g      -       edxl    mon enedisl   1.18E+07  2.28E+07    23 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.037   3225  n      In     g      -       edxl    mon enedisl   1.18E+07  2.28E+07    23 1.410E+07         - -   - -         - 1979 Budnar
  30532.038   3137  n      Sb     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.038   3225  n      Sb     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.039   3137  n      Sb     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.039   3225  n      Sb     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    24 1.410E+07         - -   - -         - 1979 Budnar
  30532.040   3137  n      I127   g      I128    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.040   3225  n      I127   g      I128    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.041   3137  n      I127   g      I128    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.041   3225  n      I127   g      I128    edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.042   3137  n      Ba     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.042   3225  n      Ba     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.043   3137  n      Ba     g      -       edxl    mon enedisl   1.18E+07  2.22E+07    22 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.043   3225  n      Ba     g      -       edxl    mon enedisl   1.18E+07  2.22E+07    22 1.410E+07         - -   - -         - 1979 Budnar
  30532.044   3137  n      Pr141  g      Pr142   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.044   3225  n      Pr141  g      Pr142   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.045   3137  n      Pr141  g      Pr142   edxl    mon enedisl   1.18E+07  2.28E+07    23 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.045   3225  n      Pr141  g      Pr142   edxl    mon enedisl   1.18E+07  2.28E+07    23 1.410E+07         - -   - -         - 1979 Budnar
  30532.046   3137  n      Ho165  g      Ho166   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.046   3225  n      Ho165  g      Ho166   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.047   3137  n      Ho165  g      Ho166   edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.047   3225  n      Ho165  g      Ho166   edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.048   3137  n      Ta181  g      Ta182   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.048   3225  n      Ta181  g      Ta182   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.049   3137  n      Ta181  g      Ta182   edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.049   3225  n      Ta181  g      Ta182   edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.050   3137  n      W      g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.050   3225  n      W      g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.051   3137  n      W      g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.051   3225  n      W      g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.052   3137  n      Tl     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.052   3225  n      Tl     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.053   3137  n      Tl     g      -       edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.053   3225  n      Tl     g      -       edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
  30532.054   3137  n      Pb     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.054   3225  n      Pb     g      -       sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.055   3137  n      Pb     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.055   3225  n      Pb     g      -       edxl    mon enedisl   1.18E+07  2.38E+07    25 1.410E+07         - -   - -         - 1979 Budnar
  30532.056   3137  n      Bi209  g      Bi210   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
+ 30532.056   3225  n      Bi209  g      Bi210   sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 1979 Budnar
  30532.057   3137  n      Bi209  g      Bi210   edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
+ 30532.057   3225  n      Bi209  g      Bi210   edxl    mon enedisl   1.18E+07  2.32E+07    24 1.410E+07         - -   - -         - 1979 Budnar
  30534.002   3137  n      Ge72   2n     Ge71l   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30534.003   3137  n      Y89    2n     Y88l    sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30534.004   3137  n      In115  2n     In114l  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
@@ -67689,6 +67893,7 @@
  30534.007   3137  n      Pb208  2n     Pb207m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30534.008   3137  n      Bi209  2n     Bi208l  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1979 Garg
  30536.002   3137  0      Cf252  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1979 Zhang Huan-Qiao
+ 30536.002   3225  0      Cf252  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1979 Zhang Huan-Qiao
  30537.002   3168  n      U238   2n     U237    sig     mon excfun    6.88E+06  1.60E+07    19         -         - -   - -         - 1967 Anonymous
  30538.002   3137  n      H2     el     H2      adxc    mon angdisc    28.9000  142.0000    18 1.480E+07         - -   - -         - 1979 Gul
  30538.004   3137  n      H2     el     H2      sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1979 Gul
@@ -68045,6 +68250,7 @@
  30613.015   3140  n      Mg24   inl    Mg24    adxc    mon angdisc    42.2400  102.4300     4 1.200E+07 6.010E+06 -   - -         - 1985 Adel-Fawzy
  30613.015   3140  n      Mg24   inl    Mg24    adxc    mon angdisc    42.3600  161.2600     6 1.100E+07 6.010E+06 -   - -         - 1985 Adel-Fawzy
  30613.017   3140  n      Mg24   inl    Mg24    adxc    mon angdisc    21.6300  104.7000     3 9.000E+06 6.432E+06 -   - -         - 1985 Adel-Fawzy
+ 30614.002   3225  n      Y89    2n     Y88     sig     mon excfun    1.28E+07  1.80E+07    13         -         - -   - -         - 1989 Huang Jianzhou
  30615.002   3140  n      Mn55   2n     Mn54    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1980 Lu Hanlin
  30615.003   3140  n      Mn55   2n     Mn54    sig     mon excfun    1.24E+07  1.83E+07    14         -         - -   - -         - 1980 Lu Hanlin
  30617.002   3140  n      Ge74   2n     Ge73m   sig     mon excfun    1.44E+07  1.44E+07     1         -         - -   - -         - 1981 Chindhade
@@ -68437,6 +68643,7 @@
  30758.002   3141  n      Cu     non    -       sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1986 Zhong Wenguang
  30758.003   3141  n      Si     non    -       sig     mon excfun    1.49E+07  1.49E+07     1         -         - -   - -         - 1986 Zhong Wenguang
  30759.002   3130  n      In115  g      In116m  sig     mon excfun    1.44E+05  5.65E+05     2         -         - -   - -         - 1986 Ma Hongchang
+ 30759.002   3225  n      In115  g      In116r  sig     mon excfun    1.44E+05  5.65E+05     2         -         - -   - -         - 1989 Lu Hanlin
  30762.002   3141  n      Al27   el     Al27    adxc    mon angdisc     4.1500   25.9100     7 1.420E+07         - -   - -         - 1988 Ma Gonggui
  30762.003   3141  n      Ti     el     Ti      adxc    mon angdisc     4.0800   25.5000     7 1.420E+07         - -   - -         - 1988 Ma Gonggui
  30762.004   3141  n      Fe     el     Fe      adxc    mon angdisc     1.7300   25.4400     9 1.420E+07         - -   - -         - 1988 Ma Gonggui
@@ -68505,8 +68712,11 @@
  30794.004   3210  n      Te130  g      -       sig     mxw enedisl   2.29E+06  3.35E+06     3 2.530E-02         - -   - -         - 1984 Honzatko
  30795.002   3141  n      Mo     tot    -       sig     mon excfun    3.05E-03  2.25E+00   130         -         - -   - -         - 1984 Salama
  30797.002   3139  n      U233   f      -       fyc     spa nucdis     44107.9   44108.9     2 2.530E-02         - -   - -         - 1985 Nair
+ 30797.002   3225  n      U233   f      -       fyc     spa nucdis     44107.9   44108.9     2 2.530E-02         - -   - -         - 1985 Nair
  30797.004   3139  n      U235   f      -       fyc     spa nucdis     44107.9   44109.9     3 2.530E-02         - -   - -         - 1985 Nair
+ 30797.004   3225  n      U235   f      -       fyc     spa nucdis     44107.9   44109.9     3 2.530E-02         - -   - -         - 1985 Nair
  30797.006   3139  n      Pu239  f      -       fyc     spa nucdis     44107.9   44109.9     3 2.530E-02         - -   - -         - 1985 Nair
+ 30797.006   3225  n      Pu239  f      -       fyc     spa nucdis     44107.9   44109.9     3 2.530E-02         - -   - -         - 1985 Nair
  30798.002   3185  n      Pu241  f      -       fyc     spa nucdis     44107.9   44109.9     3 2.530E-02         - -   - -         - 1987 Nair
  30799.002.2 0000  n      Mg24   p      Na24    sig     mon excfun    1.36E+07  1.79E+07    13         -         - -   - -         - 1988 Janczyszyn
  30801.003   3141  n      Fe     xg     -       ddxl    mon enedisl   2.00E+05  1.85E+07   124 1.460E+07         - L  90 -         - 1983 Hlavac
@@ -68522,11 +68732,17 @@
  30803.004.1 3141  n      Au197  2n     Au196g  sig     mon excfun    1.50E+07  1.50E+07     1         -         - -   - -         - 1984 Herman
  30803.004.2 3141  n      Au197  2n     Au196g  sig     mon excfun    1.50E+07  1.50E+07     1         -         - -   - -         - 1984 Herman
  30804.002   3141  n      Al27   p      Mg27    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.002   3225  n      Al27   p      Mg27    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30804.003   3141  n      Co59   2n     Co58    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.003   3225  n      Co59   2n     Co58    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30804.004   3141  n      Co59   a      Mn56    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.004   3225  n      Co59   a      Mn56    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30804.005   3141  n      Ni58   2n     Ni57    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.005   3225  n      Ni58   2n     Ni57    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30804.006   3141  n      Ni58   p      Co58    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.006   3225  n      Ni58   p      Co58    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30804.007   3141  n      Mo98   p      Nb98m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
+ 30804.007   3225  n      Mo98   p      Nb98m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1985 Garlea
  30805.002   3141  n      Mn55   2n     Mn54    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1984 Berrada
  30805.003   3141  n      Y89    2n     Y88     sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1984 Berrada
  30805.004   3141  n      Cr50   2n     Cr49    sig     mon excfun    1.46E+07  1.46E+07     1         -         - -   - -         - 1984 Berrada
@@ -68721,6 +68937,7 @@
  30914.002   3141  n      Au197  g      Au198   sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1965 Lu Hanlin
  30914.003   3141  n      Au197  tot    -       sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1965 Lu Hanlin
  30915.002   3207  n      U235   f      -       fyc     mon nucdis     49125.9   49132.9     8 2.530E-02         - -   - -         - 1983 Shmid
+ 30915.002   3225  n      U235   f      -       fyc     mon nucdis     49125.9   49132.9     8 2.530E-02         - -   - -         - 1983 Shmid
  30918.002   3146  n      Li6    t      He4     adxc    mon angdisc    16.2602  120.0661     4 1.370E+07         - -   - -         - 1986 Bartle
  30918.002   3146  n      Li6    t      He4     adxc    mon angdisc    36.2931  100.0786     3 7.080E+06         - -   - -         - 1986 Bartle
  30918.002   3146  n      Li6    t      He4     adxc    mon angdisc    44.6021  126.4413     3 2.160E+06         - -   - -         - 1986 Bartle
@@ -68852,16 +69069,27 @@
  30966.004   3141  n      In115  inl    In115m  sig     mon excfun    1.34E+07  1.48E+07     8         -         - -   - -         - 1990 Csikai
  30966.005   3141  n      In115  p      Cd115g  sig     mon excfun    1.35E+07  1.48E+07     8         -         - -   - -         - 1990 Csikai
  30967.002   3141  n      Mo92   p      Nb92m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.002   3225  n      Mo92   p      Nb92m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.003   3141  n      Mo95   p      Nb95m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.003   3225  n      Mo95   p      Nb95m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.004   3141  n      Mo95   p      Nb95g   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.004   3225  n      Mo95   p      Nb95g   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.005   3141  n      Mo96   p      Nb96    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.005   3225  n      Mo96   p      Nb96    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.006   3141  n      Mo97   p      Nb97    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.006   3225  n      Mo97   p      Nb97    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.007   3141  n      Mo92   a      Zr89    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.007   3225  n      Mo92   a      Zr89    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.008   3141  n      Mo98   a      Zr95    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.008   3225  n      Mo98   a      Zr95    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.009   3141  n      Mo100  a      Zr97    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.009   3225  n      Mo100  a      Zr97    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.010   3141  n      Mo92   2n     Mo91    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.010   3225  n      Mo92   2n     Mo91    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.012   3141  n      Mo98   p      Nb98m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.012   3225  n      Mo98   p      Nb98m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
  30967.013   3141  n      Mo95   p      Nb95    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1990 Zaidi
+ 30967.013   3225  n      Mo95   p      Nb95    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1991 Zaidi
  30972.002   3141  n      Zn66   2n     Zn65    sig     mon excfun    1.35E+07  1.48E+07     4         -         - -   - -         - 1989 Wagner
  30972.003   3141  n      Zr     x      Zr95    sigc    mon excfun    1.35E+07  1.48E+07     4         -         - -   - -         - 1989 Wagner
  30972.004   3141  n      Y89    2n     Y88     sig     mon excfun    1.36E+07  1.48E+07     4         -         - -   - -         - 1989 Wagner
@@ -69086,28 +69314,52 @@
  31246.011   3170  n      Eu151  g      Eu152m  sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1960 Hans
  31246.013   3142  n      Os190  g      Os191   sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1960 Hans
  31247.002   3142  n      Cl35   2n     Cl34m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.002   3142  n      Cl35   2n     Cl34m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.003   3142  n      K39    2n     K38g    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.003   3142  n      K39    2n     K38g    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.004   3142  n      Ga69   2n     Ga68    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.004   3142  n      Ga69   2n     Ga68    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.005   3142  n      Ga71   2n     Ga70    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.005   3142  n      Ga71   2n     Ga70    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.006   3142  n      Cr50   2n     Cr49    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.006   3142  n      Cr50   2n     Cr49    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.007   3142  n      Ge70   2n     Ge69    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.007   3142  n      Ge70   2n     Ge69    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.008   3142  n      Ge76   2n     Ge75    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.008   3142  n      Ge76   2n     Ge75    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.009   3142  n      Sr84   x      Sr83g   sigc    mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.009   3142  n      Sr84   x      Sr83g   sigc    mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.010   3142  n      Mo100  2n     Mo99    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.010   3142  n      Mo100  2n     Mo99    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.011   3142  n      Ag107  2n     Ag106g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.011   3142  n      Ag107  2n     Ag106g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.012   3142  n      Ag109  2n     Ag108g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.012   3142  n      Ag109  2n     Ag108g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.013   3142  n      Cd116  2n     Cd115m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.013   3142  n      Cd116  2n     Cd115m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.014   3142  n      Cd116  2n     Cd115g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.014   3142  n      Cd116  2n     Cd115g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.015   3142  n      Pr141  2n     Pr140   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.015   3142  n      Pr141  2n     Pr140   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.016   3173  n      Eu151  2n     Eu150m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.016   3173  n      Eu151  2n     Eu150m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.017   3170  n      Eu153  2n     Eu152m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.017   3170  n      Eu153  2n     Eu152m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.018   3142  n      Gd160  2n     Gd159   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.018   3142  n      Gd160  2n     Gd159   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.019   3142  n      Ho165  2n     Ho164   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.019   3142  n      Ho165  2n     Ho164   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.020   3142  n      Yb176  2n     Yb175   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.020   3142  n      Yb176  2n     Yb175   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.021   3142  n      Re187  2n     Re186   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.021   3225  n      Re187  2n     Re186g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.022   3142  n      Ir191  2n     Ir190n  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.022   3142  n      Ir191  2n     Ir190n  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.023   3142  n      Sc45   2n     Sc44g   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.023   3142  n      Sc45   2n     Sc44g   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.024   3142  n      Sb121  2n     Sb120g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.024   3142  n      Sb121  2n     Sb120g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
+ 31247.025   3142  n      Sb123  2n     Sb122g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31247.025   3142  n      Sb123  2n     Sb122g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1961 Khurana
  31248.002   3121  n      Zn68   g      Zn69m   sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1962 Mangal
  31248.003   3121  n      Zn68   g      Zn69    sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1962 Mangal
@@ -69329,10 +69581,16 @@
  31437.006   3144  n      Ru102  a      Mo99    sig     mon excfun    1.34E+07  1.54E+07     5         -         - -   - -         - 1993 Kielan
  31437.007   3144  n      Ru104  p      Tc104   sig     mon excfun    1.30E+07  1.66E+07     8         -         - -   - -         - 1993 Kielan
  31438.002   3144  n      Ni58   2n     Ni57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.002   3144  n      Ni58   2n     Ni57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31438.003   3202  n      Ni58   x      Co57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.003   3225  n      Ni58   x      Co57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.004   3144  n      Ni61   p      Co61    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31438.004   3144  n      Ni61   p      Co61    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31438.005   3174  n      Ni62   p      Co62m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.005   3174  n      Ni62   p      Co62m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31438.006   3144  n      Ni62   a      Fe59    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.006   3144  n      Ni62   a      Fe59    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
+ 31438.007   3144  n      Ni64   a      Fe61    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31438.007   3144  n      Ni64   a      Fe61    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1993 Zaidi
  31439.002.1 3202  n      Sm152  p      Pm152g  sig     mon excfun    1.45E+07  1.45E+07     1         -         - -   - -         - 1993 Kirov
  31439.002.2 3202  n      Sm152  p      Pm152m  sig     mon excfun    1.45E+07  1.45E+07     1         -         - -   - -         - 1993 Kirov
@@ -69347,18 +69605,32 @@
  31444.003   3144  n      Ni60   p      Co60    sig     mon excfun    1.27E+07  1.74E+07     4         -         - -   - -         - 1994 Lu Hanlin
  31444.004   3144  n      Ni62   a      Fe59    sig     mon excfun    1.27E+07  1.74E+07     4         -         - -   - -         - 1994 Lu Hanlin
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.37E+07    59 1.406E+07         - L 130 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.37E+07    59 1.406E+07         - L 130 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.39E+07    60 1.406E+07         - L 140 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.39E+07    60 1.406E+07         - L 140 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.39E+07    60 1.406E+07         - L 150 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.39E+07    60 1.406E+07         - L 150 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L  80 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L  80 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L  90 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L  90 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L 110 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L 110 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L 120 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.41E+07    61 1.406E+07         - L 120 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  50 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  50 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  60 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  60 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  70 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L  70 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L 100 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.43E+07    62 1.406E+07         - L 100 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.49E+07    65 1.406E+07         - L  30 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.49E+07    65 1.406E+07         - L  30 -         - 1993 Vilaithong
  31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.49E+07    65 1.406E+07         - L  40 -         - 1993 Vilaithong
+ 31445.002   3185  n      Fe     xn     -       ddxl    mon enedisl   2.10E+06  1.49E+07    65 1.406E+07         - L  40 -         - 1993 Vilaithong
+ 31445.015   3185  n      Fe     xn     -       edxl    mon enedisl   2.10E+06  1.45E+07    63 1.406E+07         - -   - -         - 1993 Vilaithong
  31445.015   3185  n      Fe     xn     -       edxl    mon enedisl   2.10E+06  1.45E+07    63 1.406E+07         - -   - -         - 1993 Vilaithong
  31447.012   3148  n      Ni58   2n     Ni57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1992 Geraldo
  31447.013   3148  n      I127   2n     I126    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1992 Geraldo
@@ -69491,9 +69763,16 @@
  31464.033   3146  n      Mo92   a      Zr89g   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1996 Osman
  31464.034   3146  n      Mo100  2n     Mo99    sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1996 Osman
  31465.002   0000  n      Na23   inl    Na23    sigg    mon enedisl   6.28E+05  1.64E+06     2 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.002   3225  n      Na23   inl    Na23    sigg    mon enedisl   6.28E+05  1.64E+06     2 1.460E+07         - -   - -         - 1999 Hlavac
  31465.003   0000  n      Na23   a      F20     sigg    mon enedisl   6.56E+05  8.23E+05     2 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.003   3225  n      Na23   a      F20     sigg    mon enedisl   6.56E+05  8.23E+05     2 1.460E+07         - -   - -         - 1999 Hlavac
  31465.005   0000  n      P31    inl    P31     sigg    mon enedisl   1.27E+06  2.23E+06     3 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.005   3225  n      P31    inl    P31     sigg    mon enedisl   1.27E+06  2.23E+06     3 1.460E+07         - -   - -         - 1999 Hlavac
  31465.006   0000  n      V51    inl    V51     sigg    mon enedisl   9.29E+05  2.33E+06     9 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.006   3225  n      V51    inl    V51     sigg    mon enedisl   9.29E+05  2.33E+06     9 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.009   3225  n      Si28   inl    Si28    sigg    mon enedisl   2.84E+06  2.84E+06     1 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.010   3225  n      Si28   p      Al28    sigg    mon enedisl   9.42E+05  1.59E+06     4 1.460E+07         - -   - -         - 1999 Hlavac
+ 31465.011   3225  n      Si28   a      Mg25    sigg    mon enedisl   3.90E+05  9.75E+05     3 1.460E+07         - -   - -         - 1999 Hlavac
  31466.002   0000  n      Si28   inl    Si28    sigg    mon enedisl   2.84E+06  2.84E+06     1 1.460E+07         - -   - -         - 1999 Hlavac
  31466.003   0000  n      Si28   p      Al28    sigg    mon enedisl   9.42E+05  1.59E+06     4 1.460E+07         - -   - -         - 1999 Hlavac
  31466.004   0000  n      Si28   a      Mg25    sigg    mon enedisl   3.90E+05  9.75E+05     3 1.460E+07         - -   - -         - 1999 Hlavac
@@ -69550,6 +69829,10 @@
  31484.006   3170  n      W186   2n     W185    sig     mon excfun    1.35E+07  1.47E+07     5         -         - -   - -         - 1997 Kong Xiangzhong
  31484.007   3170  n      W182   na     Hf178n  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1997 Kong Xiangzhong
  31486.002   3146  n      C12    el     C12     sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1995 Zhang Kun
+ 31486.002   3225  n      C12    el     C12     sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1995 Zhang Kun
+ 31486.003   3225  n      C12    el     C12     adxc    mon angdisc     2.7000  134.3000    14 1.470E+07         - -   - -         - 1995 Zhang Kun
+ 31486.004   3225  n      C12    inl    C12     adxc    mon angdisc    16.3000   96.3000    11 1.470E+07 4.440E+06 -   - -         - 1995 Zhang Kun
+ 31486.004   3225  n      C12    inl    C12     adxc    mon angdisc    31.1000  137.5000     8 1.470E+07 9.630E+06 -   - -         - 1995 Zhang Kun
  31488.002   3146  n      Zr90   p      Y90m    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1998 Ranjita Sarkar
  31488.003   3146  n      Zr91   p      Y91m    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 1998 Ranjita Sarkar
  31489.010   3146  n      Cl35   g      Cl36    sig     mxw excfun    2.50E-02  2.50E-02     1         -         - -   - -         - 1997 Venturini
@@ -69729,6 +70012,7 @@
  31507.004   3167  n      Ni58   a      Fe55    sig     mon excfun    5.00E+06  7.00E+06     3         -         - -   - -         - 1997 Gledenov
  31508.002.2 0000  n      Fe54   a      Cr51    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1997 Suarez
  31508.003   0000  n      Fe54   a      Cr51    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1997 Suarez
+ 31509.002.2 3225  n      Mg25   x      Na24    sig     mon excfun    1.34E+07  1.81E+07    10         -         - -   - -         - 1999 Janczyszyn
  31510.002   0000  n      Sc45   a      K42     sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1997 Suarez
  31510.003   0000  n      Sc45   2n     Sc44g   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1997 Suarez
  31510.004   0000  n      Sc45   2n     Sc44m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 1997 Suarez
@@ -69744,10 +70028,18 @@
  31514.003.1 3155  n      Nd150  g      Nd151   sig     mon excfun    4.60E+05  5.70E+05     2         -         - -   - -         - 1999 Afzal Ansari
  31514.003.2 3155  n      Nd150  g      Nd151   sig     mon excfun    7.60E+05  3.05E+06     6         -         - -   - -         - 1999 Afzal Ansari
  31515.002   0000  n      Mg24   p      Na24    sig     fis excfun    1.32E+06  1.32E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.002   3225  n      Mg24   p      Na24    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
  31515.003   0000  n      Mg25   p      Na25    sig     fis excfun    1.32E+06  1.32E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.003   3225  n      Mg25   p      Na25    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
  31515.004   0000  n      Al27   p      Mg27    sig     fis excfun    1.32E+06  1.32E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.004   3225  n      Al27   p      Mg27    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
  31515.005   0000  n      Al27   a      Na24    sig     fis excfun    1.32E+06  1.32E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.005   3225  n      Al27   a      Na24    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
  31515.006   0000  n      Si28   p      Al28    sig     fis excfun    1.32E+06  1.32E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.006   3225  n      Si28   p      Al28    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.007   3225  n      Si29   p      Al29    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.008   3225  n      Si30   a      Mg27    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
+ 31515.009   3225  n      P31    a      Al28    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2000 Arribere
  31516.002   0000  n      Ni60   p      Co60m   sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2001 Arribere
  31516.003   0000  n      Ni61   p      Co61    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2001 Arribere
  31516.004   0000  n      Ni58   2n     Ni57    sig     fis excfun    1.50E+06  1.50E+06     1         -         - -   - -         - 2001 Arribere
@@ -70152,6 +70444,7 @@
  31606.004   3145  n      V51    xn     -       ddxl    mon enedisl   1.62E+06  1.14E+07    39 1.026E+07         - L  35 -         - 2005 Schmidt
  31606.004   3145  n      V51    xn     -       ddxl    mon enedisl   1.62E+06  1.14E+07    39 1.026E+07         - L  45 -         - 2005 Schmidt
  31607.002   3127  n      W186   g      W187    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2008 Nguyen Van Do
+ 31607.002   3225  n      W186   g      W187    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2008 Nguyen Van Do
  31608.002   3127  n      U238   xn     -       ddxl    mon enedisl   1.65E+06  1.04E+07    23 1.000E+07         - L  45 -         - 1999 Qi Bujia
  31608.002   3127  n      U238   xn     -       ddxl    mon enedisl   1.65E+06  1.04E+07    23 1.000E+07         - L  70 -         - 1999 Qi Bujia
  31608.002   3127  n      U238   xn     -       ddxl    mon enedisl   1.65E+06  1.04E+07    23 1.000E+07         - L  90 -         - 1999 Qi Bujia
@@ -70179,6 +70472,9 @@
  31609.011   3208  n      Lu175  2n     Lu174   sig     mon excfun    1.41E+07  1.46E+07     2         -         - -   - -         - 2007 Junhua Luo
  31609.012   3208  n      Pt198  2n     Pt197   sig     mon excfun    1.41E+07  1.46E+07     2         -         - -   - -         - 2007 Junhua Luo
  31609.013   3208  n      Se82   2n     Se81    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2007 Junhua Luo
+ 31610.002   3225  n      As75   2n     As74    sig     mon excfun    1.35E+07  1.48E+07     3         -         - -   - -         - 2007 Fei Tuo
+ 31610.003   3225  n      As75   p      Ge75    sig     mon excfun    1.35E+07  1.48E+07     3         -         - -   - -         - 2007 Fei Tuo
+ 31610.004   3225  n      As75   a      Ga72    sig     mon excfun    1.35E+07  1.48E+07     3         -         - -   - -         - 2007 Fei Tuo
  31611.002   3158  n      Pd102  g      -       sig     spa enedisl   1.19E+05  3.85E+05     2 2.530E-02         - -   - -         - 2008 Krticka
  31611.003   3158  n      Pd104  g      -       sig     spa enedisl   2.81E+05  6.81E+06     7 2.530E-02         - -   - -         - 2008 Krticka
  31611.004   3158  n      Pd105  g      -       sig     spa enedisl   2.22E+05  7.63E+06    98 2.530E-02         - -   - -         - 2008 Krticka
@@ -70246,11 +70542,18 @@
  31627.003   3170  n      Nd148  2n     Nd147   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2004 Pu Zhong-Sheng
  31627.004   3170  n      Nd142  2n     Nd141   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2004 Pu Zhong-Sheng
  31628.002   3128  n      Ge76   2n     Ge75    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.002   3225  n      Ge76   2n     Ge75    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.003   3128  n      Ge70   2n     Ge69    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.003   3128  n      Ge70   2n     Ge69    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.004   3128  n      Ge70   p      Ga70    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.004   3128  n      Ge70   p      Ga70    sig     mon excfun    1.41E+07  1.41E+07     1         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.005   3128  n      Ge72   p      Ga72    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.005   3225  n      Ge72   p      Ga72    sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.006   3128  n      Ge73   p      Ga73    sig     mon excfun    1.41E+07  1.46E+07     2         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.006   3128  n      Ge73   p      Ga73    sig     mon excfun    1.41E+07  1.46E+07     2         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.007   3128  n      Ge72   a      Zn69m   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.007   3128  n      Ge72   a      Zn69m   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
+ 31628.008   3146  n      Ge74   a      Zn71m   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
  31628.008   3146  n      Ge74   a      Zn71m   sig     mon excfun    1.35E+07  1.46E+07     3         -         - -   - -         - 2006 Pu Zhong-Sheng
  31629.002   3128  n      Te128  2n     Te127m  sig     mon excfun    1.41E+07  1.46E+07     2         -         - -   - -         - 2007 Zhou Feng-Qun
  31630.002   3129  n      Hf176  2n     Hf175   sig     mon excfun    1.06E+07  1.80E+07     5         -         - -   - -         - 1999 Lu Hanlin
@@ -70324,6 +70627,7 @@
  31654.008   3131  n      Ge74   a      Zn71m   sig     mon excfun    1.36E+07  1.41E+07     2         -         - L glin%Lan -         - 2008 Changlin Lan
  31654.009   3131  n      Ge76   2n     Ge75    sig     mon excfun    1.36E+07  1.41E+07     2         -         - L glin%Lan -         - 2008 Changlin Lan
  31656.002   3133  n      Mo98   g      Mo99    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2009 Nguyen Van Do
+ 31656.002   3225  n      Mo98   g      Mo99    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2009 Nguyen Van Do
  31660.002   3133  n      Ho165  g      Ho166g  sig     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2009 Rajput
  31661.002   3133  n      Os190  p      Re190m  sig     mon excfun    1.35E+07  1.48E+07     2         -         - -   - -         - 2009 Junhua Luo
  31661.003   3133  n      Os190  p      Re190g  sig     mon excfun    1.35E+07  1.48E+07     2         -         - -   - -         - 2009 Junhua Luo
@@ -70481,7 +70785,9 @@
  31712.023   3165  n      Ba138  g      Ba139   sig     mon excfun    2.40E+04  2.40E+04     1         -         - -   - -         - 1973 Sriramachandra Murty
  31712.024   3165  n      Ce140  g      Ce141   sig     mon excfun    2.40E+04  2.40E+04     1         -         - -   - -         - 1973 Sriramachandra Murty
  31713.002   3153  n      Re185  g      Re186   sig     mon excfun    2.40E+04  1.48E+05     5         -         - -   - -         - 2011 Tan
+ 31713.002   3225  n      Re185  g      Re186g  sig     mon excfun    2.40E+04  1.48E+05     5         -         - -   - -         - 2011 Tan
  31713.003   3153  n      Re187  g      Re188   sig     mon excfun    2.40E+04  1.48E+05     5         -         - -   - -         - 2011 Tan
+ 31713.003   3225  n      Re187  g      Re188   sig     mon excfun    2.40E+04  1.48E+05     5         -         - -   - -         - 2011 Tan
  31714.002.1 3162  n      Au197  2n     Au196   sig     mon excfun    3.04E+07  3.59E+07     2         -         - -   - -         - 2013 Vrzalova
  31714.002.2 3162  n      Au197  2n     Au196   sig     mon excfun    4.70E+07  9.40E+07     6         -         - -   - -         - 2013 Vrzalova
  31714.003.1 3162  n      Au197  4n     Au194   sig     mon excfun    3.04E+07  3.59E+07     2         -         - -   - -         - 2013 Vrzalova
@@ -70733,10 +71039,15 @@
  31772.002   3177  n      Fe56   g      -       sig     mon enedisl   3.52E+05  3.52E+05     1 2.530E-02         - -   - -         - 2017 Firestone
  31772.004   3177  n      Fe56   g      Fe57    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2017 Firestone
  31773.002   3179  n      W186   g      W187    sig     mon excfun    2.53E-02  2.53E-02     2         -         - -   - -         - 2017 Al-Abyad
+ 31773.002   3225  n      W186   g      W187    sig     mon excfun    2.53E-02  2.53E-02     2         -         - -   - -         - 2017 Al-Abyad
  31779.002   3181  n      Pb208  g      Pb209   sig     spa excfun    3.50E+04  3.50E+04     1         -         - -   - -         - 2017 Weissman
+ 31779.002   3225  n      Pb208  g      Pb209   sig     spa excfun    3.50E+04  3.50E+04     1         -         - -   - -         - 2017 Weissman
  31779.003   3181  n      Pb208  g      Pb209   sig     mxw excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 2017 Weissman
+ 31779.003   3225  n      Pb208  g      Pb209   sig     mxw excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 2017 Weissman
  31779.004   3181  n      Cu63   g      Cu64    sig     spa excfun    3.50E+04  3.50E+04     1         -         - -   - -         - 2017 Weissman
+ 31779.004   3225  n      Cu63   g      Cu64    sig     spa excfun    3.50E+04  3.50E+04     1         -         - -   - -         - 2017 Weissman
  31779.005   3181  n      Cu63   g      Cu64    sig     mxw excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 2017 Weissman
+ 31779.005   3225  n      Cu63   g      Cu64    sig     mxw excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 2017 Weissman
  31780.002.1 3197  n      Bi209  g      Bi210g  sig     spa excfun    3.49E+04  3.49E+04     1         -         - -   - -         - 2017 Shor
  31780.002.2 3197  n      Bi209  g      Bi210g  sig     spa excfun    3.49E+04  3.49E+04     1         -         - -   - -         - 2017 Shor
  31780.002.3 3197  n      Bi209  g      Bi210g  sig     spa excfun    3.49E+04  3.49E+04     1         -         - -   - -         - 2017 Shor
@@ -71025,21 +71336,38 @@
  31857.018   3209  n      Ta181  7n     Ta175   sig     mon excfun    5.90E+07  8.93E+07     4         -         - -   - -         - 2023 Vrzalova
  31857.019   3209  n      Ta181  8n     Ta174   sig     mon excfun    6.64E+07  8.93E+07     3         -         - -   - -         - 2023 Vrzalova
  31858.002   3210  n      Ti     x      Sc47    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.002   3210  n      Ti     x      Sc47    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.003   3210  n      Ni58   p      Co58    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.003   3210  n      Ni58   p      Co58    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.004   3210  n      Ti48   p      Sc48    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.004   3210  n      Ti48   p      Sc48    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.005   3210  n      Nb93   2n     Nb92    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.005   3225  n      Nb93   2n     Nb92m   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.006   3210  n      Y89    2n     Y88     sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.006   3210  n      Y89    2n     Y88     sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.007   3210  n      Fe56   p      Mn56    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.007   3210  n      Fe56   p      Mn56    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.008   3210  n      Au197  2n     Au196   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.008   3210  n      Au197  2n     Au196   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.009   3210  n      Mg24   p      Na24    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.009   3210  n      Mg24   p      Na24    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.010   3210  n      Ni58   x      Co57    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.010   3210  n      Ni58   x      Co57    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.011   3210  n      Zr90   2n     Zr89    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.011   3210  n      Zr90   2n     Zr89    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.012   3210  n      Co59   a      Mn56    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.012   3210  n      Co59   a      Mn56    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.013   3210  n      Co59   2n     Co58    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.013   3210  n      Co59   2n     Co58    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.014   3210  n      Co59   p      Fe59    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.014   3210  n      Co59   p      Fe59    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.015   3210  n      V51    a      Sc48    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.015   3210  n      V51    a      Sc48    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.016   3210  n      Mn55   2n     Mn54    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.016   3210  n      Mn55   2n     Mn54    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.017   3210  n      Tm169  2n     Tm168   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.017   3210  n      Tm169  2n     Tm168   sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
+ 31858.018   3210  n      Ti46   p      Sc46    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31858.018   3210  n      Ti46   p      Sc46    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2023 Kostal
  31859.002   3219  n      Y89    2n     Y88     sig     mon excfun    1.76E+07  2.25E+07     3         -         - -   - -         - 2025 Jarosik
  31859.003   3219  n      Y89    3n     Y87g    sig     mon excfun    2.25E+07  2.25E+07     1         -         - -   - -         - 2025 Jarosik
@@ -71303,7 +71631,9 @@
  32223.002   3148  n      Fe     xg     -       edxl    mon enedisl   2.18E+06  2.10E+07    60 1.410E+07         - -   - -         - 2009 Bondar
  32223.003   3133  n      Bi209  xg     -       edxl    mon enedisl   2.24E+06  1.70E+07    50 1.410E+07         - -   - -         - 2009 Bondar
  32224.004   3150  n      Ta181  g      Ta182n  sig     mon excfun    1.90E+03  1.43E+07     5         -         - -   - -         - 2010 Dzysiuk
+ 32224.004   3225  n      Ta181  g      Ta182n  sig     mon excfun    1.90E+03  1.43E+07     5         -         - -   - -         - 2010 Dzysiuk
  32224.005   3150  n      Ta181  g      Ta182   sig     mon excfun    2.85E+06  2.85E+06     1         -         - -   - -         - 2010 Dzysiuk
+ 32224.005   3225  n      Ta181  g      Ta182   sig     mon excfun    2.85E+06  2.85E+06     1         -         - -   - -         - 2010 Dzysiuk
  32226.002   3143  n      Te122  el     Te122   adxl    mon angdisl    30.0000  152.0000     5 1.200E+06         - -   - -         - 1987 Musaelyan
  32226.002   3143  n      Te122  el     Te122   adxl    mon angdisl    30.0000  152.0000     5 1.970E+06         - -   - -         - 1987 Musaelyan
  32226.003   3143  n      Te122  inl    Te122   sig     mon excfun    1.97E+06  1.97E+06     1         - 5.641E+05 -   - -         - 1987 Musaelyan
@@ -71374,31 +71704,57 @@
  32231.005   3174  n      Ge76   2n     Ge75    sig     mon excfun    1.40E+07  1.40E+07     1         -         - -   - -         - 2007 Begun
  32232.002   3153  n      Cd     xg     -       edxl    mon enedisl   2.19E+06  2.00E+07    60 1.410E+07         - -   - -         - 2011 Bondar
  32233.002   3158  n      Dy156  2n     Dy155   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.002   3225  n      Dy156  2n     Dy155   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.003   3158  n      Dy158  2n     Dy157   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.003   3225  n      Dy158  2n     Dy157   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.006   3158  n      Dy156  p      Tb156   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.006   3225  n      Dy156  p      Tb156   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.007   3158  n      Er162  p      Ho162   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.007   3225  n      Er162  p      Ho162   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.008   3158  n      Er170  p      Ho170g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.008   3225  n      Er170  p      Ho170g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.009   3158  n      Yb174  a      Er171   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.009   3225  n      Yb174  a      Er171   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.010   3158  n      Yb174  p      Tm174   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.010   3225  n      Yb174  p      Tm174   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.011   3158  n      Yb176  na     Er172   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.011   3225  n      Yb176  na     Er172   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.012   3158  n      Yb176  a      Er173   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.012   3225  n      Yb176  a      Er173   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.013   3158  n      Yb176  x      Tm175   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.013   3225  n      Yb176  x      Tm175   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.014   3158  n      Yb168  2n     Yb167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.014   3225  n      Yb168  2n     Yb167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.017   3162  n      Dy160  p      Tb160   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.017   3225  n      Dy160  p      Tb160   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2013 Dzysiuk
  32233.018   3162  n      Dy163  p      Tb163   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.018   3225  n      Dy163  p      Tb163   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.019   3162  n      Dy164  a      Gd161   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.019   3225  n      Dy164  a      Gd161   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.020   3162  n      Er162  2n     Er161   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.020   3225  n      Er162  2n     Er161   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.021   3162  n      Er164  2n     Er163   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.021   3225  n      Er164  2n     Er163   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.022   3162  n      Er166  p      Ho166   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.022   3225  n      Er166  p      Ho166g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.023   3162  n      Er167  p      Ho167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.023   3225  n      Er167  p      Ho167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.024   3162  n      Er168  p      Ho168   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.024   3225  n      Er168  p      Ho168   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.025   3162  n      Er168  a      Dy165   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.025   3225  n      Er168  a      Dy165   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.026   3162  n      Er170  a      Dy167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.026   3225  n      Er170  a      Dy167   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.027   3162  n      Yb170  2n     Yb169   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.027   3225  n      Yb170  2n     Yb169   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.028   3162  n      Yb176  2n     Yb175   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.028   3225  n      Yb176  2n     Yb175   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.029   3162  n      Yb172  p      Tm172   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.029   3225  n      Yb172  p      Tm172   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.030   3162  n      Yb173  p      Tm173   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.030   3225  n      Yb173  p      Tm173   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32233.031   3162  n      Yb176  p      Tm176   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
+ 32233.031   3225  n      Yb176  p      Tm176   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 2012 Dzysiuk
  32234.002   3160  n      Fe54   tot    -       sig     mon excfun    2.00E+00  6.36E+03    61         -         - -   - -         - 1994 Litvinskij
  32234.004   3160  n      Fe56   tot    -       sig     mon excfun    2.00E+00  6.36E+03    61         -         - -   - -         - 1994 Litvinskij
  32234.006   3160  n      Fe57   tot    -       sig     mon excfun    2.00E+00  6.36E+03    61         -         - -   - -         - 1994 Litvinskij
@@ -71550,13 +71906,21 @@
  32550.002   3192  n      W186   g      W187    sig     mon excfun    5.00E+05  1.50E+06     3         -         - -   - -         - 2001 Guohui Zhang
  32551.002   3208  n      Mo92   p      Nb92m   sig     mon excfun    5.03E+06  1.91E+07    13         -         - -   - -         - 1998 Zhao Wenrong
  32552.002   0000  n      Pd102  p      Rh102m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.002   3225  n      Pd102  p      Rh102m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong
  32552.003   0000  n      Pd102  p      Rh102g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.003   3225  n      Pd102  p      Rh102g  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong
  32552.004   0000  n      Pd105  p      Rh105   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.004   3225  n      Pd105  p      Rh105   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong
  32552.005   0000  n      Pd106  p      Rh106m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.005   3225  n      Pd106  p      Rh106m  sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong
  32552.006   0000  n      Pd106  a      Ru103   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.006   3225  n      Pd106  a      Ru103   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong
  32552.007   0000  n      Pd108  a      Ru105   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.007   3225  n      Pd108  a      Ru105   sig     mon excfun    1.47E+07  1.47E+07     1         -         - -   - -         - 1999 Kong
  32552.008   0000  n      Pd102  2n     Pd101   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.008   3225  n      Pd102  2n     Pd101   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong
  32552.009   0000  n      Pd110  2n     Pd109   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong Xiangzhong
+ 32552.009   3225  n      Pd110  2n     Pd109   sig     mon excfun    1.35E+07  1.47E+07     3         -         - -   - -         - 1999 Kong
  32553.002   0000  n      U235   f      Cs135   fyc     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1998 Zhang Shengdong
  32555.002   3192  n      Ta181  g      Ta182   sig     mon excfun    1.12E+04  1.00E+05    20         -         - -   - -         - 1988 Xia Yijun
  32576.002   3147  n      Cu63   a      Co60    sig     mon excfun    1.36E+07  1.48E+07     6         -         - -   - -         - 1990 Wang Yongchang
@@ -71726,6 +72090,7 @@
  32665.002.1 3144  n      U235   f      -       fyi     fis nucdis     35086.9   53136.9     7 2.530E-02         - -   - -         - 1987 Chih-Hao Lee
  32665.002.2 3144  n      U235   f      -       fyc     fis nucdis     35087.9   53138.9     4 2.530E-02         - -   - -         - 1987 Chih-Hao Lee
  32667.002   3121  n      U232   f      -       fyc     mxw nucdis     36089.9   58148.9     9 2.530E-02         - -   - -         - 1985 Hasan
+ 32667.002   3225  n      U235   f      -       fyc     mxw nucdis     36089.9   58148.9     9 2.530E-02         - -   - -         - 1985 Hasan
  32669.002   3139  n      Te120  2n     Te119m  sig     mon excfun    1.35E+07  1.46E+07     2         -         - -   - -         - 2007 Zhou
  32669.003   3139  n      Te120  2n     Te119g  sig     mon excfun    1.35E+07  1.46E+07     2         -         - -   - -         - 2007 Zhou
  32669.004   3139  n      Te122  2n     Te121m  sig     mon excfun    1.35E+07  1.46E+07     2         -         - -   - -         - 2007 Zhou
@@ -72776,8 +73141,11 @@
  33025.010   3143  n      Al27   a      Na24    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2009 Lalremruata
  33025.011   3143  n      Ni     xa     -       sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2009 Lalremruata
  33026.005   3143  n      Np237  f      -       fyi     mon nucdis     50128.9   59148.9    40 1.900E+06         - -   - -         - 2007 Naik
+ 33026.005   3225  n      Np237  f      -       fyi     mon nucdis     50128.9   59148.9    40 1.900E+06         - -   - -         - 2007 Naik
  33026.006   3143  n      Am241  f      -       fyi     mon nucdis     50128.9   59148.9    39 1.900E+06         - -   - -         - 2007 Naik
+ 33026.006   3225  n      Am241  f      -       fyi     mon nucdis     50128.9   59148.9    39 1.900E+06         - -   - -         - 2007 Naik
  33026.007   3143  n      Am243  f      -       fyi     mon nucdis     50128.9   59148.9    49 1.900E+06         - -   - -         - 2007 Naik
+ 33026.007   3225  n      Am243  f      -       fyi     mon nucdis     50128.9   59148.9    49 1.900E+06         - -   - -         - 2007 Naik
  33027.002   3143  n      Ge76   2n     Ge75m   sig     mon excfun    1.37E+07  1.48E+07     3         -         - -   - -         - 2009 Attar
  33027.003   3143  n      Ge76   2n     Ge75g   sig     mon excfun    1.37E+07  1.48E+07     3         -         - -   - -         - 2009 Attar
  33027.004   3143  n      As75   p      Ge75m   sig     mon excfun    1.37E+07  1.48E+07     3         -         - -   - -         - 2009 Attar
@@ -72789,28 +73157,49 @@
  33028.008   3223  n      Cm245  f      -       fyi     mon nucdis     50128.9   58148.9    23 2.530E-02         - -   - -         - 1997 Naik
  33028.009   3223  0      Cf252  f      -       fyi     mon nucdis     50129.9   57144.9    15         -         - -   - -         - 1997 Naik
  33030.002   3146  n      U233   f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
+ 33030.002   3225  n      U233   f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
  33030.003   3146  n      U233   f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
+ 33030.003   3225  n      U233   f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
  33030.004   3146  n      U235   f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
+ 33030.004   3225  n      U235   f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
  33030.005   3146  n      U235   f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
+ 33030.005   3225  n      U235   f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
  33030.006   3146  n      Pu239  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
+ 33030.006   3225  n      Pu239  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
  33030.007   3146  n      Pu239  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
+ 33030.007   3225  n      Pu239  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
  33030.008   3146  n      Pu241  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
+ 33030.008   3225  n      Pu241  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
  33030.009   3146  n      Pu241  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
+ 33030.009   3225  n      Pu241  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
  33030.010   3146  n      Cm245  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
+ 33030.010   3225  n      Cm245  f      -       fyc     mon nucdis     50128.9   52134.9     4 2.500E-02         - -   - -         - 1993 Naik
  33030.011   3146  n      Cm245  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
+ 33030.011   3225  n      Cm245  f      -       fyi     mon nucdis     53132.9   53132.9     1 2.500E-02         - -   - -         - 1993 Naik
  33033.002   3158  n      Th232  g      Th233   sig     spa excfun    3.70E+06  9.85E+06     2         -         - -   - -         - 2011 Naik
  33033.003   3151  n      Th232  g      Th233   sig     mon excfun    3.70E+06  9.85E+06     2         -         - -   - -         - 2011 Naik
  33033.004   3151  n      Th232  2n     Th231   sig     mon excfun    9.85E+06  9.85E+06     1         -         - -   - -         - 2011 Naik
  33034.003   3154  n      Cr53   p      V53     sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.003   3154  n      Cr53   p      V53     sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.005   3154  n      Zn68   p      Cu68m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.005   3154  n      Zn68   p      Cu68m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.010   3154  n      Sn118  p      In118r  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.010   3154  n      Sn118  p      In118r  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.011   3157  n      Sn120  p      In120   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.011   3157  n      Sn120  p      In120   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.012   3154  n      Ba138  p      Cs138   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.012   3225  n      Ba138  p      Cs138   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.013   3154  n      Cr     x      V52     sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.013   3154  n      Cr     x      V52     sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.014   3154  n      Zn     x      Cu66    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.014   3154  n      Zn     x      Cu66    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.015   3154  n      Mo     x      Nb97g   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.015   3154  n      Mo     x      Nb97g   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.016   3154  n      Mo     x      Nb97m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.016   3154  n      Mo     x      Nb97m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.017   3154  n      Sn     x      In116r  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.017   3154  n      Sn     x      In116r  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
+ 33034.018   3154  n      Sn     x      In117g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33034.018   3154  n      Sn     x      In117g  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2012 Lalremruata
  33036.002   3155  n      Pa234  f      -       sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2011 Naik
  33037.002   3157  n      Zr94   g      Zr95    sig     spa excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2012 Prajapati
@@ -72835,8 +73224,11 @@
  33044.002   3159  n      Th232  g      Th233   sig     mon excfun    1.35E+07  1.73E+07     3         -         - -   - -         - 2012 Mukerji
  33044.003   3159  n      Th232  2n     Th231   sig     mon excfun    1.73E+07  1.73E+07     1         -         - -   - -         - 2012 Mukerji
  33045.002.1 3160  n      Fe56   p      Mn56    sig     mon excfun    5.90E+06  5.90E+06     1         -         - -   - -         - 2013 Mulik
+ 33045.002.1 3225  n      Fe56   p      Mn56    sig     mon excfun    5.90E+06  5.90E+06     1         -         - -   - -         - 2013 Mulik
  33045.002.2 3160  n      Fe56   p      Mn56    sig     mon excfun    9.85E+06  1.55E+07     2         -         - -   - -         - 2013 Mulik
+ 33045.002.2 3225  n      Fe56   p      Mn56    sig     mon excfun    9.85E+06  1.55E+07     2         -         - -   - -         - 2013 Mulik
  33045.003   3160  n      Fe56   p      Mn56    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2013 Mulik
+ 33045.003   3225  n      Fe56   p      Mn56    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2013 Mulik
  33048.002   3164  0      Cf252  f      -       fyc     mon nucdis     44105.9   44109.9     4         -         - -   - -         - 1984 Nair
  33049.002   3164  0      Cf252  f      -       fyc     mon nucdis     58141.9   62155.9     9         -         - -   - -         - 1985 Tomar
  33050.002   3164  0      Cf252  f      -       fyc     mon nucdis     56139.9   56142.9     3         -         - -   - -         - 1988 Ramaswami
@@ -72848,6 +73240,7 @@
  33052.002   3171  n      U238   f      -       fyc     mon nucdis     35084.9   62153.9    49 5.420E+06         - -   - -         - 2013 Naik
  33052.002   3171  n      U238   f      -       fyc     mon nucdis     35084.9   62153.9    49 7.750E+06         - -   - -         - 2013 Naik
  33055.002   3171  n      Ba137  inl    Ba137m  sig     spa excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 2014 Barough
+ 33055.002   3225  n      Ba137  inl    Ba137m  sig     spa excfun    2.00E+06  2.00E+06     1         -         - -   - -         - 2014 Barough
  33056.002   3171  n      U238   g      U239    sig     mon excfun    5.90E+06  1.55E+07     2         -         - -   - -         - 2014 Mulik
  33056.003   3171  n      U238   2n     U237    sig     mon excfun    1.55E+07  1.55E+07     1         -         - -   - -         - 2014 Mulik
  33057.002   3171  n      Th232  f      -       fyc     mon nucdis     36085.1   61150.9    33 1.009E+07         - -   - -         - 2014 Naik
@@ -72901,6 +73294,7 @@
  33094.002   3187  n      Ni58   p      Co58    sig     mon excfun    5.89E+06  1.59E+07     3         -         - -   - -         - 2015 Shivashankar
  33094.003   3187  n      Ni58   p      Co58    sig     mon excfun    5.89E+06  1.59E+07     3         -         - -   - -         - 2015 Shivashankar
  33096.002   3178  n      Au197  g      Au198   sig     mon excfun    1.12E+06  4.12E+06     4         -         - -   - -         - 2015 Vansola
+ 33096.002   3225  n      Au197  g      Au198   sig     mon excfun    1.12E+06  4.12E+06     4         -         - -   - -         - 2015 Vansola
  33097.002   3187  n      Ba138  g      Ba139   sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2016 Panikkath
  33097.003   3187  n      Ba138  g      Ba139   sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2016 Panikkath
  33097.004   3187  n      Pr141  g      Pr142   sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2016 Panikkath
@@ -72910,6 +73304,7 @@
  33098.002   3178  n      Th232  f      -       fyc     mon nucdis     36085.9   61150.9    34 7.750E+06         - -   - -         - 2016 Naik
  33098.002   3178  n      Th232  f      -       fyc     mon nucdis     36085.9   61150.9    34 9.350E+06         - -   - -         - 2016 Naik
  33100.002   3178  n      Mn55   g      Mn56    sig     mon excfun    1.12E+06  4.12E+06     4         -         - -   - -         - 2016 Vansola
+ 33100.002   3225  n      Mn55   g      Mn56    sig     mon excfun    1.12E+06  4.12E+06     4         -         - -   - -         - 2016 Vansola
  33101.002   3178  n      U238   f      -       fyc     spa nucdis     38091.9   60147.9    12 1.252E+07         - -   - -         - 2014 Mukerji
  33101.002   3178  n      U238   f      -       fyc     spa nucdis     38091.9   60147.9    12 9.350E+06         - -   - -         - 2014 Mukerji
  33102.004   3181  n      U235   f      -       nup     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1963 Kapoor
@@ -72944,8 +73339,11 @@
  33126.003   3193  n      U238   g      U239    sig     spa excfun    5.08E+06  1.66E+07     4         -         - -   - -         - 2019 Mukherjee
  33127.002   3193  n      Ce140  2n     Ce139m  sig     mon excfun    1.37E+07  1.48E+07     5         -         - -   - -         - 2019 Bharud
  33128.002   3193  n      Ni58   p      Co58    sig     spa excfun    2.97E+06  3.37E+06     2         -         - -   - -         - 2019 Parashari
+ 33128.002   3193  n      Ni58   p      Co58    sig     spa excfun    2.97E+06  3.37E+06     2         -         - -   - -         - 2019 Parashari
  33128.003   3193  n      Ni58   p      Co58    sig     spa excfun    5.99E+06  1.70E+07     3         -         - -   - -         - 2019 Parashari
+ 33128.003   3225  n      Ni58   p      Co58    sig     spa excfun    5.99E+06  1.70E+07     3         -         - -   - -         - 2019 Parashari
  33128.004   3193  n      Ni58   2n     Ni57    sig     spa excfun    1.40E+07  1.70E+07     2         -         - -   - -         - 2019 Parashari
+ 33128.004   3225  n      Ni58   2n     Ni57    sig     spa excfun    1.40E+07  1.70E+07     2         -         - -   - -         - 2019 Parashari
  33129.002   3204  n      Nb93   2n     Nb92m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2019 Pasha
  33129.003   3204  n      Nb93   a      Y90m    sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2019 Pasha
  33129.004   3204  n      Mo92   p      Nb92m   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2019 Pasha
@@ -73055,6 +73453,8 @@
  33170.005   3207  n      Nd142  2n     Nd141m  sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2022 Bholane
  33170.006   3207  n      Nd146  p      Pr146   sig     mon excfun    1.48E+07  1.48E+07     1         -         - -   - -         - 2022 Bholane
  33171.002   3207  n      Nb93   2n     Nb92m   sig     spa excfun    1.40E+07  2.00E+07     2         -         - -   - -         - 2022 Mehta
+ 33171.002   3225  n      Nb93   2n     Nb92m   sig     spa excfun    1.40E+07  2.00E+07     2         -         - -   - -         - 2022 Mehta
+ 33171.003   3207  n      Sr88   2n     Sr87m   sig     spa excfun    1.40E+07  1.70E+07     2         -         - -   - -         - 2022 Mehta
  33171.003   3207  n      Sr88   2n     Sr87m   sig     spa excfun    1.40E+07  1.70E+07     2         -         - -   - -         - 2022 Mehta
  33173.002   3208  n      U232   f      -       fyc     spa nucdis     25137.9   58148.9    43 2.530E-02         - -   - -         - 2022 Naik
  33173.003   3208  n      U232   f      -       fyc     mon nucdis     31072.9   63158.9   111 2.530E-02         - -   - -         - 2022 Naik

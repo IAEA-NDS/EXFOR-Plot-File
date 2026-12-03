@@ -1,0 +1,23 @@
+# EXFOR #         : 30400.050  
+# EXFOR Ver.      : 20260706
+# TRANS #         : 3225
+# Author          : Z.Dezso et al.
+# Reference       : Proceedings of Seminar on Aspects of Cf-252,Karlsruhe 1975 page 29
+# DOI             : N/A
+# Quantity        : natBa(n,x)135mBa independent production cross section
+# REACTION        : 56-BA-0(N,X)56-BA-135-M,,SIG,,FIS
+# File ID         : n-Ba-x-sig-excfun-fis-prodBa135m_Dezso_1975_30400.050
+# File created    : 2026-12-03T08:10:58+0000
+#
+# npts            : 1           
+# xmin            :   1.4100E+06
+# xmax            :   1.4100E+06
+# ymin            :   2.5500E-01
+# ymax            :   2.5500E-01
+#
+#---------------------------------------------------
+# Einc        dEinc       sig         dsig        
+#  eV          eV          b           b          
+#---------------------------------------------------
+  1.4100E+06  0.0000E+00  2.5500E-01  2.8000E-02
+#---------------------------------------------------

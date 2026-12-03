@@ -1,0 +1,23 @@
+# EXFOR #         : 30400.049  
+# EXFOR Ver.      : 20260706
+# TRANS #         : 3225
+# Author          : Z.Dezso et al.
+# Reference       : Proceedings of Seminar on Aspects of Cf-252,Karlsruhe 1975 page 29
+# DOI             : N/A
+# Quantity        : 138Ba(n,g)139Ba cross section
+# REACTION        : 56-BA-138(N,G)56-BA-139,,SIG,,FIS
+# File ID         : n-Ba138-g-sig-excfun-fis-prodBa139_Dezso_1975_30400.049
+# File created    : 2026-12-03T08:10:58+0000
+#
+# npts            : 1           
+# xmin            :   1.4100E+06
+# xmax            :   1.4100E+06
+# ymin            :   3.8000E-03
+# ymax            :   3.8000E-03
+#
+#---------------------------------------------------
+# Einc        dEinc       sig         dsig        
+#  eV          eV          b           b          
+#---------------------------------------------------
+  1.4100E+06  0.0000E+00  3.8000E-03  4.0000E-04
+#---------------------------------------------------

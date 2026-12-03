@@ -1,21 +1,21 @@
 # EXFOR #         : 30532.039  
-# EXFOR Ver.      : 20090503
-# TRANS #         : 3137
+# EXFOR Ver.      : 20260616
+# TRANS #         : 3225
 # Author          : M.Budnar et al.
 # Reference       : Report INDC(YUG)-6, 1979
 # DOI             : N/A
 # Quantity        : natSb(n,g) energy differential cross section
 # REACTION        : 51-SB-0(N,G),,DE
 # File ID         : n-Sb-g-edxl-enedisl-mon-einc1.410E+07_Budnar_1979_30532.039
-# File created    : 2026-11-25T14:37:17+0000
+# File created    : 2026-12-03T08:11:31+0000
 #
 # Einc (eV)       :   1.4100E+07
 # dEinc (eV)      :   6.7500E+05
 #
-# npts            : 25          
+# npts            : 24          
 # xmin            :   1.1750E+07
 # xmax            :   2.3750E+07
-# ymin            :   0.0000E+00
+# ymin            :   2.0000E-12
 # ymax            :   3.9100E-10
 #
 #---------------------------------------------------
@@ -45,6 +45,5 @@
   2.1750E+07  0.0000E+00  2.5000E-11  1.8000E-11
   2.2250E+07  0.0000E+00  2.3000E-11  2.0000E-11
   2.2750E+07  0.0000E+00  2.0000E-12  7.0000E-12
-  2.3250E+07  0.0000E+00  0.0000E+00  0.0000E+00
   2.3750E+07  0.0000E+00  3.0000E-12  1.8000E-11
 #---------------------------------------------------

@@ -1,0 +1,23 @@
+# EXFOR #         : 30400.038  
+# EXFOR Ver.      : 20260706
+# TRANS #         : 3225
+# Author          : Z.Dezso et al.
+# Reference       : Proceedings of 4.All Union Conf.on Neutron Phys.,Kiev,18-22 Apr 1977 3 page 32
+# DOI             : N/A
+# Quantity        : natMo(n,x)99Mo independent production cross section
+# REACTION        : 42-MO-0(N,X)42-MO-99,,SIG,,FIS
+# File ID         : n-Mo-x-sig-excfun-fis-prodMo99_Dezso_1977_30400.038
+# File created    : 2026-12-03T08:10:58+0000
+#
+# npts            : 1           
+# xmin            :   1.4100E+06
+# xmax            :   1.4100E+06
+# ymin            :   2.6300E-02
+# ymax            :   2.6300E-02
+#
+#---------------------------------------------------
+# Einc        dEinc       sig         dsig        
+#  eV          eV          b           b          
+#---------------------------------------------------
+  1.4100E+06  0.0000E+00  2.6300E-02  1.3000E-03
+#---------------------------------------------------
