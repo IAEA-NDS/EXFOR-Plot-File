@@ -1,0 +1,25 @@
+# EXFOR #         : L0296.002  
+# EXFOR Ver.      : 20261007
+# TRANS #         : L060
+# Author          : J.Song et al.
+# Reference       : Phys.Rev.C 114 (2026) 034605
+# DOI             : 10.1103/6zdl-krbq
+# Quantity        : 197Au(g,x)195mPt independent production cross section
+# REACTION        : 79-AU-197(G,X)78-PT-195-M,,SIG
+# File ID         : g-Au197-x-sig-excfun-mon-prodPt195m_Song_2026_l0296.002
+# File created    : 2026-12-09T06:12:03+0000
+#
+# npts            : 3           
+# xmin            :   2.7239E+07
+# xmax            :   3.1053E+07
+# ymin            :   2.1500E-04
+# ymax            :   5.0000E-04
+#
+#---------------------------------------------------
+# Einc        dEinc       sig         dsig        
+#  eV          eV          b           b          
+#---------------------------------------------------
+  2.7239E+07  1.5090E+06  2.1500E-04  3.8300E-04
+  2.9245E+07  1.2640E+06  3.1600E-04  5.2700E-04
+  3.1053E+07  8.4300E+05  5.0000E-04  4.0700E-04
+#---------------------------------------------------
