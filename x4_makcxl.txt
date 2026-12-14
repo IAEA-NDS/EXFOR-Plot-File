@@ -40358,6 +40358,7 @@
  21494.010   2306  n      Pu239  f      -       sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1966 White
  21494.011   2306  n      Pu241  f      -       sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1966 White
  21495.002   2234  0      Pu240  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1966 Baron
+ 21495.002   2325  0      Pu240  f      -       nup     mon sponnu    0.00E+00  0.00E+00     1         -         - -   - -         - 1966 Baron
  21496.002   0000  n      Th227  f      -       nup     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1969 Flynn
  21496.003   0000  n      Th227  f      -       fyc     mxw nucdis     35083.9   60147.9    28 2.530E-02         - -   - -         - 1969 Flynn
  21496.005   0000  n      Th227  f      Cs136   fyi     mxw excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 1969 Flynn
@@ -45087,6 +45088,7 @@
  22270.003   2225  n      Ti50   x      Sc50g   sigc    mon excfun    9.98E+06  1.05E+07     2         -         - -   - -         - 1992 Molla
  22271.006   2225  n      C12    g      -       sigc    spa excfun    9.98E+06  1.05E+07     2 3.000E+04         - -   - -         - 1991 Nagai
  22271.007   2258  n      C12    g      C13     sig     spa excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 1991 Nagai
+ 22271.007   2325  n      C12    g      C13     sig     spa excfun    3.00E+04  3.00E+04     1         -         - -   - -         - 1991 Nagai
  22272.003   2258  n      Li7    g      -       sig     spa excfun    3.00E+04  3.00E+04     1 3.000E+04         - -   - -         - 1991 Nagai
  22275.002   0000  n      Te122  tot    -       sig     mon excfun    1.25E+04  9.00E+04     7         -         - -   - -         - 1992 Xia
  22275.003   0000  n      Te123  tot    -       sig     mon excfun    1.25E+04  9.00E+04     7         -         - -   - -         - 1992 Xia
@@ -63541,36 +63543,67 @@
  23071.005   2266  n      U233   g      U234    sig     mon excfun    8.43E-01  9.46E+02    62         -         - -   - -         - 2007 Berthoumieux
  23072.009   2262  n      U233   f      -       sig     mon excfun    3.41E-02  1.06E+06  4530         -         - -   - -         - 2009 Calviani
  23073.004   2241  n      Fe56   inl    Fe56    sig     mon excfun    8.62E+05  1.75E+07  1024         -         - -   - -         - 2013 Negret
+ 23073.004   2325  n      Fe56   inl    Fe56    sig     mon excfun    8.62E+05  1.75E+07  1024         -         - -   - -         - 2014 Negret
  23073.008   2241  n      Fe56   inl    Fe56    sigg    mon excfun    8.60E+05  1.75E+07  1025         -         - -   - L 8.468E+05 2013 Negret
+ 23073.008   2325  n      Fe56   inl    Fe56    sigg    mon excfun    8.60E+05  1.75E+07  1025         -         - -   - L 8.468E+05 2014 Negret
  23073.009   2241  n      Fe56   inl    Fe56    sigg    mon excfun    2.12E+06  1.74E+07   475         -         - -   - L 1.238E+06 2013 Negret
+ 23073.009   2325  n      Fe56   inl    Fe56    sigg    mon excfun    2.12E+06  1.74E+07   475         -         - -   - L 1.238E+06 2014 Negret
  23073.010   2241  n      Fe56   inl    Fe56    sigg    mon excfun    2.69E+06  1.67E+07   148         -         - -   - L 1.811E+06 2013 Negret
+ 23073.010   2325  n      Fe56   inl    Fe56    sigg    mon excfun    2.69E+06  1.67E+07   148         -         - -   - L 1.811E+06 2014 Negret
  23073.011   2241  n      Fe56   inl    Fe56    sigg    mon excfun    2.95E+06  1.62E+07    76         -         - -   - L 2.095E+06 2013 Negret
+ 23073.011   2325  n      Fe56   inl    Fe56    sigg    mon excfun    2.95E+06  1.62E+07    76         -         - -   - L 2.095E+06 2014 Negret
  23073.012   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.00E+06  1.62E+07   158         -         - -   - L 2.113E+06 2013 Negret
+ 23073.012   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.00E+06  1.62E+07   158         -         - -   - L 2.113E+06 2014 Negret
  23073.013   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.17E+06  1.44E+07   118         -         - -   - L 2.273E+06 2013 Negret
+ 23073.013   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.17E+06  1.44E+07   118         -         - -   - L 2.273E+06 2014 Negret
  23073.014   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.17E+06  1.69E+07   149         -         - -   - L 1.038E+06 2013 Negret
+ 23073.014   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.17E+06  1.69E+07   149         -         - -   - L 1.038E+06 2014 Negret
  23073.015   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.42E+06  1.59E+07   124         -         - -   - L 2.523E+06 2013 Negret
+ 23073.015   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.42E+06  1.59E+07   124         -         - -   - L 2.523E+06 2014 Negret
  23073.016   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.43E+06  1.60E+07   106         -         - -   - L 1.303E+06 2013 Negret
+ 23073.016   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.43E+06  1.60E+07   106         -         - -   - L 1.303E+06 2014 Negret
  23073.017   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.39E+06  1.48E+07    28         -         - -   - L 1.360E+06 2013 Negret
+ 23073.017   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.39E+06  1.48E+07    28         -         - -   - L 1.360E+06 2014 Negret
  23073.018   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.49E+06  1.60E+07    97         -         - -   - L 3.448E+06 2013 Negret
+ 23073.018   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.49E+06  1.60E+07    97         -         - -   - L 3.448E+06 2014 Negret
  23073.019   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.79E+06  1.62E+07    57         -         - -   - L 1.671E+06 2013 Negret
+ 23073.019   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.79E+06  1.62E+07    57         -         - -   - L 1.671E+06 2014 Negret
  23073.020   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.65E+06  1.22E+07    29         -         - -   - L 2.983E+06 2013 Negret
+ 23073.020   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.65E+06  1.22E+07    29         -         - -   - L 2.983E+06 2014 Negret
  23073.021   2241  n      Fe56   inl    Fe56    sigg    mon excfun    3.91E+06  1.67E+07    96         -         - -   - L 1.771E+06 2013 Negret
+ 23073.021   2325  n      Fe56   inl    Fe56    sigg    mon excfun    3.91E+06  1.67E+07    96         -         - -   - L 1.771E+06 2014 Negret
  23073.022   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.13E+06  1.62E+07    69         -         - -   - L 3.202E+06 2013 Negret
+ 23073.022   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.13E+06  1.62E+07    69         -         - -   - L 3.202E+06 2014 Negret
  23073.023   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.05E+06  1.52E+07    37         -         - -   - L 3.254E+06 2013 Negret
+ 23073.023   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.05E+06  1.52E+07    37         -         - -   - L 3.254E+06 2014 Negret
  23073.024   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.00E+06  1.48E+07    19         -         - -   - L 2.035E+06 2013 Negret
+ 23073.024   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.00E+06  1.48E+07    19         -         - -   - L 2.035E+06 2014 Negret
  23073.025   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.40E+06  1.41E+07    22         -         - -   - L 1.335E+06 2013 Negret
+ 23073.025   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.40E+06  1.41E+07    22         -         - -   - L 1.335E+06 2014 Negret
  23073.026   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.46E+06  1.48E+07    17         -         - -   - L 1.852E+06 2013 Negret
+ 23073.026   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.46E+06  1.48E+07    17         -         - -   - L 1.852E+06 2014 Negret
  23073.027   2241  n      Fe56   inl    Fe56    sigg    mon excfun    4.53E+06  1.41E+07    21         -         - -   - L 3.663E+06 2013 Negret
+ 23073.027   2325  n      Fe56   inl    Fe56    sigg    mon excfun    4.53E+06  1.41E+07    21         -         - -   - L 3.663E+06 2014 Negret
  23073.035   2241  n      Fe56   inl    Fe56    sig     mon excfun    8.62E+05  4.46E+06   644         - 8.468E+05 -   - -         - 2013 Negret
+ 23073.035   2325  n      Fe56   inl    Fe56    sig     mon excfun    8.62E+05  4.46E+06   644         - 8.468E+05 -   - -         - 2014 Negret
  23073.036   2241  n      Fe56   inl    Fe56    sig     mon excfun    2.12E+06  4.54E+06   287         - 2.085E+06 -   - -         - 2013 Negret
+ 23073.036   2325  n      Fe56   inl    Fe56    sig     mon excfun    2.12E+06  4.54E+06   287         - 2.085E+06 -   - -         - 2014 Negret
  23073.037   2241  n      Fe56   inl    Fe56    sig     mon excfun    2.70E+06  4.49E+06   159         - 2.658E+06 -   - -         - 2013 Negret
+ 23073.037   2325  n      Fe56   inl    Fe56    sig     mon excfun    2.70E+06  4.49E+06   159         - 2.658E+06 -   - -         - 2014 Negret
  23073.038   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.00E+06  4.53E+06    28         - 2.942E+06 -   - -         - 2013 Negret
+ 23073.038   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.00E+06  4.53E+06    28         - 2.942E+06 -   - -         - 2014 Negret
  23073.039   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.01E+06  4.50E+06    80         - 2.960E+06 -   - -         - 2013 Negret
+ 23073.039   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.01E+06  4.50E+06    80         - 2.960E+06 -   - -         - 2014 Negret
  23073.040   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.18E+06  4.50E+06    68         - 3.120E+06 -   - -         - 2013 Negret
+ 23073.040   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.18E+06  4.50E+06    68         - 3.120E+06 -   - -         - 2014 Negret
  23073.041   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.18E+06  4.50E+06    68         - 3.123E+06 -   - -         - 2013 Negret
+ 23073.041   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.18E+06  4.50E+06    68         - 3.123E+06 -   - -         - 2014 Negret
  23073.042   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.42E+06  4.50E+06    53         - 3.370E+06 -   - -         - 2013 Negret
+ 23073.042   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.42E+06  4.50E+06    53         - 3.370E+06 -   - -         - 2014 Negret
  23073.043   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.46E+06  4.51E+06    26         - 3.389E+06 -   - -         - 2013 Negret
+ 23073.043   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.46E+06  4.51E+06    26         - 3.389E+06 -   - -         - 2014 Negret
  23073.044   2241  n      Fe56   inl    Fe56    sig     mon excfun    3.47E+06  4.53E+06    11         - 3.445E+06 -   - -         - 2013 Negret
+ 23073.044   2325  n      Fe56   inl    Fe56    sig     mon excfun    3.47E+06  4.53E+06    11         - 3.445E+06 -   - -         - 2014 Negret
  23074.002.2 2214  n      Np237  g      Np238   sig     mon excfun    2.00E-02  1.46E+01  1964         -         - -   - -         - 2007 Mizumoto
  23075.002   2236  n      Np237  g      Np238   sig     spa excfun    1.82E+05  1.82E+05     1         -         - -   - -         - 2009 Harada
  23075.003   2236  n      Np237  g      Np238   sig     spa excfun    1.85E+05  1.85E+05     1         -         - -   - -         - 2009 Harada
@@ -64257,17 +64290,29 @@
  23255.002   2244  n      Tb159  g      Tb160   sig     mon excfun    3.67E+06  6.85E+06     4         -         - -   - -         - 2015 Dzysiuk
  23256.002   2244  n      U235   inl    U235m   sig     spa excfun    1.44E+06  1.44E+06     1         -         - -   - -         - 2015 Belier
  23258.003   2241  n      Mg24   inl    Mg24    sigg    mon excfun    1.43E+06  1.69E+07   736         -         - -   - L 1.369E+06 2014 Olacel
+ 23258.003   2325  n      Mg24   inl    Mg24    sigg    mon excfun    1.43E+06  1.69E+07   736         -         - -   - L 1.369E+06 2014 Olacel
  23258.004   2241  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.71E+07   258         -         - -   - L 2.755E+06 2014 Olacel
+ 23258.004   2325  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.71E+07   258         -         - -   - L 2.755E+06 2014 Olacel
  23258.005   2241  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.67E+07   248         -         - -   - L 2.870E+06 2014 Olacel
+ 23258.005   2325  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.67E+07   248         -         - -   - L 2.870E+06 2014 Olacel
  23258.006   2241  n      Mg24   inl    Mg24    sigg    mon excfun    6.13E+06  1.71E+07   118         -         - -   - L 3.866E+06 2014 Olacel
+ 23258.006   2325  n      Mg24   inl    Mg24    sigg    mon excfun    6.13E+06  1.71E+07   118         -         - -   - L 3.866E+06 2014 Olacel
  23258.007   2241  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.60E+07   215         -         - -   - L 4.238E+06 2014 Olacel
+ 23258.007   2325  n      Mg24   inl    Mg24    sigg    mon excfun    4.42E+06  1.60E+07   215         -         - -   - L 4.238E+06 2014 Olacel
  23258.008   2241  n      Mg24   inl    Mg24    sigg    mon excfun    6.28E+06  1.60E+07   106         -         - -   - L 4.641E+06 2014 Olacel
+ 23258.008   2325  n      Mg24   inl    Mg24    sigg    mon excfun    6.28E+06  1.60E+07   106         -         - -   - L 4.641E+06 2014 Olacel
  23258.009   2241  n      Mg24   inl    Mg24    sig     mon excfun    1.43E+06  6.69E+06   678         - 1.369E+06 -   - -         - 2014 Olacel
+ 23258.009   2325  n      Mg24   inl    Mg24    sig     mon excfun    1.43E+06  6.69E+06   678         - 1.369E+06 -   - -         - 2014 Olacel
  23258.010   2241  n      Mg24   inl    Mg24    sig     mon excfun    4.31E+06  7.93E+06   189         - 4.123E+06 -   - -         - 2014 Olacel
+ 23258.010   2325  n      Mg24   inl    Mg24    sig     mon excfun    4.31E+06  7.93E+06   189         - 4.123E+06 -   - -         - 2014 Olacel
  23258.011   2241  n      Mg24   inl    Mg24    sig     mon excfun    4.42E+06  6.69E+06   135         - 4.238E+06 -   - -         - 2014 Olacel
+ 23258.011   2325  n      Mg24   inl    Mg24    sig     mon excfun    4.42E+06  6.69E+06   135         - 4.238E+06 -   - -         - 2014 Olacel
  23258.012   2241  n      Mg24   inl    Mg24    sig     mon excfun    5.48E+06  7.93E+06   108         - 5.235E+06 -   - -         - 2014 Olacel
+ 23258.012   2325  n      Mg24   inl    Mg24    sig     mon excfun    5.48E+06  7.93E+06   108         - 5.235E+06 -   - -         - 2014 Olacel
  23258.013   2241  n      Mg24   inl    Mg24    sig     mon excfun    6.28E+06  8.14E+06    74         - 6.011E+06 -   - -         - 2014 Olacel
+ 23258.013   2325  n      Mg24   inl    Mg24    sig     mon excfun    6.28E+06  8.14E+06    74         - 6.011E+06 -   - -         - 2014 Olacel
  23258.014   2241  n      Mg24   inl    Mg24    sig     mon excfun    1.43E+06  1.78E+07   902         -         - -   - -         - 2014 Olacel
+ 23258.014   2325  n      Mg24   inl    Mg24    sig     mon excfun    1.43E+06  1.78E+07   902         -         - -   - -         - 2014 Olacel
  23260.066   2241  n      K41    g      K42     sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2014 Farina Arbocco
  23260.067   2241  n      K41    g      K42     sig     mon excfun    2.53E-02  2.53E-02     2         -         - -   - -         - 2014 Farina Arbocco
  23260.068   2241  n      Cr50   g      Cr51    sig     mon excfun    2.53E-02  2.53E-02     1         -         - -   - -         - 2014 Farina Arbocco
@@ -64685,6 +64730,7 @@
  23297.005   2302  n      O16    g      -       sig     mon excfun    1.57E+05  5.65E+05     7         - 0.000E+00 -   - -         - 2020 Nagai
  23297.005   2302  n      O16    g      -       sig     mon excfun    1.57E+05  5.65E+05     7         - 8.710E+05 -   - -         - 2020 Nagai
  23297.006   2302  n      O16    g      O17     sig     mon excfun    1.57E+05  5.65E+05     7         -         - -   - -         - 2020 Nagai
+ 23297.006   2325  n      O16    g      O17     sig     mon excfun    1.57E+05  5.65E+05     7         -         - -   - -         - 2020 Nagai
  23298.002   2302  n      O16    g      -       sig     mon excfun    1.57E+05  5.65E+05     7 3.900E+05         - -   - -         - 2003 Matsushima
  23298.002   2302  n      O16    g      -       sig     mon excfun    1.57E+05  5.65E+05     7 4.280E+05         - -   - -         - 2003 Matsushima
  23298.002   2302  n      O16    g      -       sig     mon excfun    1.57E+05  5.65E+05     7 4.700E+05         - -   - -         - 2003 Matsushima
@@ -65633,6 +65679,7 @@
  23756.003.2 2312  n      Th232  f      -       sig     mon excfun    3.00E+06  1.78E+07    10         -         - -   - -         - 2021 Michalopoulou
  23757.003   2311  n      Ge72   g      Ge73    sig     mon excfun    4.38E+04  3.06E+05    44         -         - -   - -         - 2021 Dietz
  23759.003   2311  n      Zr92   g      Zr93    sig     mxw excfun    5.00E+03  1.00E+05    18         -         - -   - -         - 2022 Tagliente
+ 23759.003   2325  n      Zr92   g      Zr93    sig     mxw excfun    5.00E+03  1.00E+05    18         -         - -   - -         - 2022 Tagliente
  23762.002.1 2298  n      Ho165  2n     Ho164m  sig     mon excfun    1.01E+07  1.07E+07     3         -         - -   - -         - 2020 Georgali
  23762.002.2 2298  n      Ho165  2n     Ho164m  sig     mon excfun    1.71E+07  1.96E+07     4         -         - -   - -         - 2020 Georgali
  23762.003.1 2298  n      Ho165  2n     Ho164g  sig     mon excfun    1.01E+07  1.07E+07     3         -         - -   - -         - 2020 Georgali
@@ -65719,6 +65766,20 @@
  23855.004   2322  n      Se78   g      Se79    sig     spa excfun    2.00E+04  5.41E+05     5         -         - -   - -         - 2024 Kamada
  23855.005   2322  n      Se80   g      Se81    sig     spa excfun    2.00E+04  5.42E+05     5         -         - -   - -         - 2024 Kamada
  23855.006   2322  n      Se82   g      Se83    sig     spa excfun    1.50E+04  5.44E+05     6         -         - -   - -         - 2024 Kamada
+ 23859.002   2325  n      Cr50   g      Cr51    sig     spa excfun    2.50E+04  2.50E+04     2         -         - -   - -         - 2025 Perez-Maroto
+ 23860.002   2325  n      Ni58   inl    Ni58    adxgl   spa enedisl   3.54E+05  5.82E+06    41 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.003   2325  n      Ni60   inl    Ni60    adxgl   spa enedisl   1.21E+05  4.02E+06    48 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.004   2325  n      Ni61   inl    Ni61    adxgl   spa enedisl   2.82E+05  3.71E+06    15 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.005   2325  n      Ni62   inl    Ni62    adxgl   spa enedisl   7.56E+05  3.37E+06    18 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.006   2325  n      Ni64   inl    Ni64    adxgl   spa enedisl   8.78E+05  2.97E+06     6 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.007   2325  n      Ni58   p      Co58    adxgl   spa enedisl   5.87E+04  1.87E+06    30 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.009   2325  n      Zr90   inl    Zr90    adxgl   spa enedisl   1.32E+05  4.23E+06    33 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.010   2325  n      Zr91   inl    Zr91    adxgl   spa enedisl   1.51E+05  2.77E+06    17 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.011   2325  n      Zr92   inl    Zr92    adxgl   spa enedisl   2.57E+05  3.47E+06    24 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.012   2325  n      Zr94   inl    Zr94    adxgl   spa enedisl   3.81E+05  2.85E+06    19 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23860.013   2325  n      Zr96   inl    Zr96    adxgl   spa enedisl   1.47E+05  1.75E+06     8 2.180E+03         - L  90 -         - 2024 Mauerhofer
+ 23863.002   2325  n      U235   f      -       fyi     spa nucdis     34084.9   58150.9    47 2.530E-02         - -   - -         - 2021 Dey
+ 23864.002   2325  n      U235   f      -       fyi     spa nucdis     32080.9   60154.9    53 2.530E-02         - -   - -         - 2025 Dey
  23903.002   2320  n      Y89    2n     Y88     sig     mon excfun    3.55E+07  4.75E+07     2         -         - -   - -         - 2017 Bielewicz
  23903.003   2320  n      Y89    3n     Y87     sig     mon excfun    3.55E+07  4.75E+07     2         -         - -   - -         - 2017 Bielewicz
  23903.004   2320  n      Y89    4n     Y86     sig     mon excfun    3.55E+07  4.75E+07     2         -         - -   - -         - 2017 Bielewicz
