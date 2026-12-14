@@ -1,0 +1,23 @@
+# EXFOR #         : O0078.138  
+# EXFOR Ver.      : 20251215
+# TRANS #         : O101
+# Author          : R.Michel et al.
+# Reference       : Analyst (London) 114 (1989) 287
+# DOI             : N/A
+# Quantity        : natBa(p,x)127Xe cumulative production cross section
+# REACTION        : 56-BA-0(P,X)54-XE-127,CUM,SIG
+# File ID         : p-Ba-x-sigc-excfun-mon-prodXe127_Michel_1989_o0078.138
+# File created    : 2026-12-14T17:58:00+0000
+#
+# npts            : 1           
+# xmin            :   6.0000E+08
+# xmax            :   6.0000E+08
+# ymin            :   4.6200E-02
+# ymax            :   4.6200E-02
+#
+#---------------------------------------------------
+# Einc        dEinc       sig,cum     dsig,cum    
+#  eV          eV          b           b          
+#---------------------------------------------------
+  6.0000E+08  0.0000E+00  4.6200E-02  2.5000E-03
+#---------------------------------------------------
